@@ -1,0 +1,73 @@
+{
+ "name": "Rain",
+ "duration": 2.0,
+ "loop": true,
+ "about": "Weather: steady rain over a 50-stud area. Play it on a part that follows the camera so it rains wherever the player goes.",
+ "layers": [
+  {
+   "type": "particles",
+   "name": "Rain",
+   "texture": "droplet",
+   "orientation": "VelocityParallel",
+   "area": [
+    50,
+    1,
+    50
+   ],
+   "offset": [
+    0,
+    34,
+    0
+   ],
+   "shape": "Box",
+   "direction": "Bottom",
+   "spread": [
+    3,
+    3
+   ],
+   "always": true,
+   "rate": 480,
+   "lifetime": [
+    0.42,
+    0.46
+   ],
+   "speed": [
+    75,
+    85
+   ],
+   "size": [
+    [
+     0,
+     0.28
+    ],
+    [
+     1,
+     0.28
+    ]
+   ],
+   "squash": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0.35
+    ],
+    [
+     1,
+     0.35
+    ]
+   ],
+   "color": "#cfe3f5",
+   "light_emission": 0.2,
+   "light_influence": 1
+  }
+ ]
+}

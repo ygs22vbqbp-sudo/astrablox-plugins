@@ -1,0 +1,23 @@
+{
+  "name": "roblox-builder",
+  "version": "1.0.0",
+  "description": "Build Roblox games with AstraBlox and the official Roblox Studio MCP: plan, build, script, playtest and fix.",
+  "author": {
+    "name": "AstraBlox",
+    "url": "https://astrablox.one"
+  },
+  "homepage": "https://astrablox.one/connect",
+  "repository": "https://github.com/ygs22vbqbp-sudo/astrablox-plugins",
+  "keywords": [
+    "roblox",
+    "roblox-studio",
+    "luau",
+    "game-dev",
+    "astrablox",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "license": "LicenseRef-AstraBlox",
+  "privacyPolicyUrl": "https://astrablox.one/privacy"
+}

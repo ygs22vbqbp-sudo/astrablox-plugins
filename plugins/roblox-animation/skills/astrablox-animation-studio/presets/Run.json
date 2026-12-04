@@ -1,0 +1,402 @@
+{
+ "name": "Run",
+ "rig": "R15",
+ "priority": "Movement",
+ "loop": true,
+ "length": 0.6,
+ "move_speed": 11,
+ "ease": "Linear",
+ "about": "Fast run with a forward lean, high knees, pumping bent arms and a short flight phase. Feet match 11 studs/s at speed 1; at Roblox's default WalkSpeed 16 play it at 16 / 11 = 1.45.",
+ "keys": [
+  {
+   "t": 0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      -10,
+      -8,
+      0
+     ],
+     "pos": [
+      0,
+      -0.2,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     12.8,
+     0
+    ],
+    "Head": [
+     0,
+     -4.8,
+     0
+    ],
+    "RightUpperLeg": [
+     46,
+     0,
+     0
+    ],
+    "RightLowerLeg": [
+     -6,
+     0,
+     0
+    ],
+    "RightFoot": [
+     4,
+     0,
+     0
+    ],
+    "LeftUpperLeg": [
+     -36.800000000000004,
+     0,
+     0
+    ],
+    "LeftLowerLeg": [
+     -60,
+     0,
+     0
+    ],
+    "LeftFoot": [
+     -6,
+     0,
+     0
+    ],
+    "LeftUpperArm": [
+     48,
+     0,
+     -6
+    ],
+    "RightUpperArm": [
+     -43.2,
+     0,
+     6
+    ],
+    "LeftLowerArm": [
+     99.2,
+     0,
+     0
+    ],
+    "RightLowerArm": [
+     80,
+     0,
+     0
+    ]
+   },
+   "label": "right contact"
+  },
+  {
+   "t": 0.15,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      -10,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      0.12,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     0,
+     0
+    ],
+    "Head": [
+     0,
+     0,
+     0
+    ],
+    "RightUpperLeg": [
+     -4,
+     0,
+     0
+    ],
+    "RightLowerLeg": [
+     -4,
+     0,
+     0
+    ],
+    "RightFoot": [
+     0,
+     0,
+     0
+    ],
+    "LeftUpperLeg": [
+     42,
+     0,
+     0
+    ],
+    "LeftLowerLeg": [
+     -105,
+     0,
+     0
+    ],
+    "LeftFoot": [
+     12,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     0,
+     0,
+     6
+    ],
+    "LeftUpperArm": [
+     0,
+     0,
+     -6
+    ],
+    "RightLowerArm": [
+     80,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     80,
+     0,
+     0
+    ]
+   },
+   "label": "flight"
+  },
+  {
+   "t": 0.3,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      -10,
+      8,
+      0
+     ],
+     "pos": [
+      0,
+      -0.2,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     -12.8,
+     0
+    ],
+    "Head": [
+     0,
+     4.8,
+     0
+    ],
+    "LeftUpperLeg": [
+     46,
+     0,
+     0
+    ],
+    "LeftLowerLeg": [
+     -6,
+     0,
+     0
+    ],
+    "LeftFoot": [
+     4,
+     0,
+     0
+    ],
+    "RightUpperLeg": [
+     -36.800000000000004,
+     0,
+     0
+    ],
+    "RightLowerLeg": [
+     -60,
+     0,
+     0
+    ],
+    "RightFoot": [
+     -6,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     48,
+     0,
+     6
+    ],
+    "LeftUpperArm": [
+     -43.2,
+     0,
+     -6
+    ],
+    "RightLowerArm": [
+     99.2,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     80,
+     0,
+     0
+    ]
+   },
+   "label": "left contact"
+  },
+  {
+   "t": 0.44999999999999996,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      -10,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      0.12,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     0,
+     0
+    ],
+    "Head": [
+     0,
+     0,
+     0
+    ],
+    "LeftUpperLeg": [
+     -4,
+     0,
+     0
+    ],
+    "LeftLowerLeg": [
+     -4,
+     0,
+     0
+    ],
+    "LeftFoot": [
+     0,
+     0,
+     0
+    ],
+    "RightUpperLeg": [
+     42,
+     0,
+     0
+    ],
+    "RightLowerLeg": [
+     -105,
+     0,
+     0
+    ],
+    "RightFoot": [
+     12,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     0,
+     0,
+     6
+    ],
+    "LeftUpperArm": [
+     0,
+     0,
+     -6
+    ],
+    "RightLowerArm": [
+     80,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     80,
+     0,
+     0
+    ]
+   },
+   "label": "flight"
+  },
+  {
+   "t": 0.6,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      -10,
+      -8,
+      0
+     ],
+     "pos": [
+      0,
+      -0.2,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     12.8,
+     0
+    ],
+    "Head": [
+     0,
+     -4.8,
+     0
+    ],
+    "RightUpperLeg": [
+     46,
+     0,
+     0
+    ],
+    "RightLowerLeg": [
+     -6,
+     0,
+     0
+    ],
+    "RightFoot": [
+     4,
+     0,
+     0
+    ],
+    "LeftUpperLeg": [
+     -36.800000000000004,
+     0,
+     0
+    ],
+    "LeftLowerLeg": [
+     -60,
+     0,
+     0
+    ],
+    "LeftFoot": [
+     -6,
+     0,
+     0
+    ],
+    "LeftUpperArm": [
+     48,
+     0,
+     -6
+    ],
+    "RightUpperArm": [
+     -43.2,
+     0,
+     6
+    ],
+    "LeftLowerArm": [
+     99.2,
+     0,
+     0
+    ],
+    "RightLowerArm": [
+     80,
+     0,
+     0
+    ]
+   },
+   "label": "right contact"
+  }
+ ]
+}

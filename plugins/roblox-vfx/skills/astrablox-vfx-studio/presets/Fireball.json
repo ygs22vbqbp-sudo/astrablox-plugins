@@ -1,0 +1,369 @@
+{
+ "name": "Fireball",
+ "duration": 1.4,
+ "about": "A hand-cast fireball burst: bright core, licking flames, sparks, smoke, a heat flash and a small shake.",
+ "attachments": {
+  "Core": [
+   0,
+   0,
+   0
+  ]
+ },
+ "layers": [
+  {
+   "type": "particles",
+   "name": "CoreGlow",
+   "texture": "glow",
+   "shape": "Sphere",
+   "rate": 0,
+   "burst": [
+    [
+     0,
+     6
+    ]
+   ],
+   "lifetime": [
+    0.25,
+    0.35
+   ],
+   "speed": [
+    0,
+    0.5
+   ],
+   "size": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     7
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0.1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": [
+    [
+     0,
+     "#fff6c8"
+    ],
+    [
+     1,
+     "#ff9a2e"
+    ]
+   ],
+   "light_emission": 1,
+   "brightness": 4,
+   "zoffset": 1
+  },
+  {
+   "type": "particles",
+   "name": "Flames",
+   "texture": "fire_flipbook",
+   "flipbook": {
+    "layout": "Grid4x4",
+    "mode": "OneShot",
+    "fps": [
+     20,
+     28
+    ]
+   },
+   "shape": "Sphere",
+   "rate": 0,
+   "burst": [
+    [
+     0,
+     28
+    ]
+   ],
+   "lifetime": [
+    0.5,
+    0.8
+   ],
+   "speed": [
+    4,
+    9
+   ],
+   "drag": 4,
+   "acceleration": [
+    0,
+    6,
+    0
+   ],
+   "size": [
+    [
+     0,
+     1.4
+    ],
+    [
+     0.4,
+     3.2
+    ],
+    [
+     1,
+     2.2
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0.15
+    ],
+    [
+     0.6,
+     0.35
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": [
+    [
+     0,
+     "#fff1a0"
+    ],
+    [
+     0.25,
+     "#ffb02e"
+    ],
+    [
+     0.6,
+     "#ff4d12"
+    ],
+    [
+     1,
+     "#5a1004"
+    ]
+   ],
+   "rotation": [
+    -15,
+    15
+   ],
+   "rot_speed": [
+    -25,
+    25
+   ],
+   "light_emission": 1,
+   "brightness": 2.5
+  },
+  {
+   "type": "particles",
+   "name": "Sparks",
+   "texture": "spark",
+   "orientation": "VelocityParallel",
+   "shape": "Sphere",
+   "burst": [
+    [
+     0.02,
+     40
+    ]
+   ],
+   "lifetime": [
+    0.4,
+    0.9
+   ],
+   "speed": [
+    18,
+    34
+   ],
+   "drag": 3,
+   "acceleration": [
+    0,
+    -30,
+    0
+   ],
+   "size": [
+    [
+     0,
+     0.35
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "squash": [
+    [
+     0,
+     1.5
+    ],
+    [
+     1,
+     0.5
+    ]
+   ],
+   "color": "#ffd36b",
+   "transparency": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0.4
+    ]
+   ],
+   "light_emission": 1,
+   "brightness": 3
+  },
+  {
+   "type": "particles",
+   "name": "Smoke",
+   "texture": "smoke_flipbook",
+   "flipbook": {
+    "layout": "Grid4x4",
+    "mode": "OneShot",
+    "fps": [
+     12,
+     16
+    ]
+   },
+   "shape": "Sphere",
+   "burst": [
+    [
+     0.12,
+     14
+    ]
+   ],
+   "lifetime": [
+    1.2,
+    1.8
+   ],
+   "speed": [
+    2,
+    5
+   ],
+   "drag": 2,
+   "acceleration": [
+    0,
+    3,
+    0
+   ],
+   "size": [
+    [
+     0,
+     2.5
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0.45
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": [
+    [
+     0,
+     "#4a3a30"
+    ],
+    [
+     1,
+     "#1c1a1a"
+    ]
+   ],
+   "light_emission": 0,
+   "light_influence": 1,
+   "zoffset": -1
+  },
+  {
+   "type": "particles",
+   "name": "Shockwave",
+   "texture": "ring",
+   "orientation": "VelocityPerpendicular",
+   "direction": "Top",
+   "speed": [
+    0.01,
+    0.01
+   ],
+   "burst": [
+    [
+     0,
+     1
+    ]
+   ],
+   "lifetime": [
+    0.35,
+    0.35
+   ],
+   "size": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     12
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0.2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#ffb45c",
+   "light_emission": 1,
+   "brightness": 2,
+   "spread": [
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0
+   ],
+   "rot_speed": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "light",
+   "name": "Flash",
+   "kind": "PointLight",
+   "color": "#ff9a40",
+   "range": 18,
+   "keys": [
+    [
+     0,
+     0
+    ],
+    [
+     0.04,
+     9
+    ],
+    [
+     0.7,
+     0
+    ]
+   ]
+  },
+  {
+   "type": "shake",
+   "t": 0,
+   "magnitude": 0.8,
+   "duration": 0.35
+  }
+ ]
+}

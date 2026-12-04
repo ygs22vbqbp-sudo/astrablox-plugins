@@ -1,0 +1,216 @@
+{
+ "name": "Punch",
+ "rig": "R15",
+ "priority": "Action",
+ "loop": false,
+ "length": 0.45,
+ "plant_feet": true,
+ "feet": {
+  "Left": [
+   -0.15,
+   -0.45
+  ],
+  "Right": [
+   0.15,
+   0.35
+  ]
+ },
+ "about": "Right cross: the shoulder winds back, the hips and torso rotate through, the fist snaps straight out. Hit marker at full extension.",
+ "keys": [
+  {
+   "t": 0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.2,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     10,
+     0
+    ],
+    "Head": [
+     8,
+     -10,
+     0
+    ],
+    "RightUpperArm": [
+     40,
+     0,
+     18
+    ],
+    "RightLowerArm": [
+     115,
+     0,
+     0
+    ],
+    "LeftUpperArm": [
+     55,
+     0,
+     -10
+    ],
+    "LeftLowerArm": [
+     110,
+     0,
+     0
+    ]
+   },
+   "label": "guard"
+  },
+  {
+   "t": 0.1,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      -14,
+      0
+     ],
+     "pos": [
+      0,
+      -0.24,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     -12,
+     0
+    ],
+    "Head": [
+     8,
+     20,
+     0
+    ],
+    "RightUpperArm": [
+     25,
+     0,
+     22
+    ],
+    "RightLowerArm": [
+     125,
+     0,
+     0
+    ],
+    "LeftUpperArm": [
+     55,
+     0,
+     -10
+    ],
+    "LeftLowerArm": [
+     110,
+     0,
+     0
+    ]
+   },
+   "label": "load",
+   "ease": "Linear"
+  },
+  {
+   "t": 0.17,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      22,
+      0
+     ],
+     "pos": [
+      0,
+      -0.26,
+      -0.1
+     ]
+    },
+    "UpperTorso": [
+     -8,
+     26,
+     0
+    ],
+    "Head": [
+     10,
+     -40,
+     0
+    ],
+    "RightUpperArm": [
+     88,
+     20,
+     6
+    ],
+    "RightLowerArm": [
+     4,
+     0,
+     0
+    ],
+    "LeftUpperArm": [
+     40,
+     0,
+     -20
+    ],
+    "LeftLowerArm": [
+     120,
+     0,
+     0
+    ]
+   },
+   "label": "strike",
+   "marker": "Hit",
+   "dir": "Out"
+  },
+  {
+   "t": 0.45,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.2,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     10,
+     0
+    ],
+    "Head": [
+     8,
+     -10,
+     0
+    ],
+    "RightUpperArm": [
+     40,
+     0,
+     18
+    ],
+    "RightLowerArm": [
+     115,
+     0,
+     0
+    ],
+    "LeftUpperArm": [
+     55,
+     0,
+     -10
+    ],
+    "LeftLowerArm": [
+     110,
+     0,
+     0
+    ]
+   },
+   "label": "guard"
+  }
+ ]
+}

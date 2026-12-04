@@ -1,0 +1,165 @@
+{
+ "name": "Cheer",
+ "rig": "R15",
+ "priority": "Action",
+ "loop": true,
+ "length": 0.9,
+ "plant_feet": true,
+ "feet": {
+  "Left": [
+   -0.2,
+   0
+  ],
+  "Right": [
+   0.2,
+   0
+  ]
+ },
+ "about": "Victory cheer: bouncing on the spot with both fists pumping above the head. Loops.",
+ "keys": [
+  {
+   "t": 0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.35,
+      0
+     ]
+    },
+    "UpperTorso": [
+     6,
+     0,
+     0
+    ],
+    "Head": [
+     -10,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     170,
+     0,
+     20
+    ],
+    "LeftUpperArm": [
+     150,
+     0,
+     -25
+    ],
+    "RightLowerArm": [
+     20,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     60,
+     0,
+     0
+    ]
+   },
+   "label": "down"
+  },
+  {
+   "t": 0.45,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      0.0,
+      0
+     ]
+    },
+    "UpperTorso": [
+     10,
+     0,
+     0
+    ],
+    "Head": [
+     -16,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     150,
+     0,
+     25
+    ],
+    "LeftUpperArm": [
+     170,
+     0,
+     -20
+    ],
+    "RightLowerArm": [
+     60,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     20,
+     0,
+     0
+    ]
+   },
+   "label": "up"
+  },
+  {
+   "t": 0.9,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.35,
+      0
+     ]
+    },
+    "UpperTorso": [
+     6,
+     0,
+     0
+    ],
+    "Head": [
+     -10,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     170,
+     0,
+     20
+    ],
+    "LeftUpperArm": [
+     150,
+     0,
+     -25
+    ],
+    "RightLowerArm": [
+     20,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     60,
+     0,
+     0
+    ]
+   },
+   "label": "down"
+  }
+ ]
+}

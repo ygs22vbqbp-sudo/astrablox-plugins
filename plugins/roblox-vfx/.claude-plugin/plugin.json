@@ -1,0 +1,22 @@
+{
+  "name": "roblox-vfx",
+  "version": "1.0.0",
+  "description": "Roblox VFX and lighting: particles, beams, magic, explosions, weather and lighting looks, with ready presets.",
+  "author": {
+    "name": "AstraBlox",
+    "url": "https://astrablox.one"
+  },
+  "homepage": "https://astrablox.one",
+  "repository": "https://github.com/ygs22vbqbp-sudo/astrablox-plugins",
+  "license": "LicenseRef-AstraBlox",
+  "privacyPolicyUrl": "https://astrablox.one/privacy",
+  "keywords": [
+    "roblox",
+    "astrablox",
+    "vfx",
+    "particles",
+    "lighting",
+    "effects"
+  ],
+  "skills": "./skills/"
+}

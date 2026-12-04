@@ -1,0 +1,248 @@
+{
+ "name": "Teleport",
+ "duration": 1.5,
+ "about": "A teleport: energy streaks shoot up in a column, a ring spins at the feet, then a bright pop flash at the end.",
+ "layers": [
+  {
+   "type": "particles",
+   "name": "FeetRing",
+   "attachment": "Core",
+   "texture": "ring",
+   "orientation": "VelocityPerpendicular",
+   "direction": "Top",
+   "speed": [
+    0.01,
+    0.01
+   ],
+   "spread": [
+    0,
+    0
+   ],
+   "burst": [
+    [
+     0,
+     1
+    ]
+   ],
+   "lifetime": [
+    0.9,
+    0.9
+   ],
+   "size": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0.1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#a6f1ff",
+   "light_emission": 1,
+   "brightness": 2,
+   "rotation": [
+    0,
+    0
+   ],
+   "rot_speed": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "particles",
+   "name": "Column",
+   "texture": "energy",
+   "orientation": "VelocityParallel",
+   "area": [
+    4,
+    0.2,
+    4
+   ],
+   "shape": "Box",
+   "direction": "Top",
+   "spread": [
+    2,
+    2
+   ],
+   "enabled": [
+    [
+     0,
+     0.8
+    ]
+   ],
+   "rate": 90,
+   "lifetime": [
+    0.4,
+    0.6
+   ],
+   "speed": [
+    18,
+    30
+   ],
+   "size": [
+    [
+     0,
+     0.5
+    ],
+    [
+     1,
+     0.1
+    ]
+   ],
+   "squash": [
+    [
+     0,
+     2.5
+    ],
+    [
+     1,
+     2.5
+    ]
+   ],
+   "color": [
+    [
+     0,
+     "#ffffff"
+    ],
+    [
+     1,
+     "#46c8ff"
+    ]
+   ],
+   "light_emission": 1,
+   "brightness": 3
+  },
+  {
+   "type": "particles",
+   "name": "Pop",
+   "texture": "glow",
+   "burst": [
+    [
+     0.85,
+     3
+    ]
+   ],
+   "lifetime": [
+    0.25,
+    0.25
+   ],
+   "speed": [
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "attachment": "Body",
+   "size": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#e6faff",
+   "light_emission": 1,
+   "brightness": 5
+  },
+  {
+   "type": "particles",
+   "name": "PopSparks",
+   "texture": "star",
+   "burst": [
+    [
+     0.85,
+     24
+    ]
+   ],
+   "lifetime": [
+    0.4,
+    0.7
+   ],
+   "speed": [
+    10,
+    20
+   ],
+   "drag": 4,
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "attachment": "Body",
+   "size": [
+    [
+     0,
+     0.7
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "rotation": [
+    0,
+    360
+   ],
+   "rot_speed": [
+    -180,
+    180
+   ],
+   "color": "#bff2ff",
+   "light_emission": 1,
+   "brightness": 3
+  },
+  {
+   "type": "light",
+   "name": "Light",
+   "kind": "PointLight",
+   "color": "#7fdcff",
+   "range": 18,
+   "keys": [
+    [
+     0,
+     1
+    ],
+    [
+     0.8,
+     4
+    ],
+    [
+     0.86,
+     10
+    ],
+    [
+     1.3,
+     0
+    ]
+   ]
+  }
+ ]
+}

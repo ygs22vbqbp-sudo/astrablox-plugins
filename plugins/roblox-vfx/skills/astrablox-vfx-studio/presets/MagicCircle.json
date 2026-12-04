@@ -1,0 +1,190 @@
+{
+ "name": "MagicCircle",
+ "duration": 2.0,
+ "loop": true,
+ "about": "A summoning circle that stays until stopped: two counter-rotating rune rings on the ground, rising sparks and a glow.",
+ "layers": [
+  {
+   "type": "particles",
+   "name": "OuterRunes",
+   "texture": "rune_circle",
+   "orientation": "VelocityPerpendicular",
+   "direction": "Top",
+   "speed": [
+    0.01,
+    0.01
+   ],
+   "spread": [
+    0,
+    0
+   ],
+   "always": true,
+   "rate": 1,
+   "lifetime": [
+    2,
+    2
+   ],
+   "locked": true,
+   "size": 16,
+   "transparency": [
+    [
+     0,
+     1
+    ],
+    [
+     0.2,
+     0.15
+    ],
+    [
+     0.8,
+     0.15
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "rotation": [
+    0,
+    360
+   ],
+   "rot_speed": [
+    20,
+    20
+   ],
+   "color": "#5fd6ff",
+   "light_emission": 1,
+   "brightness": 2.5,
+   "offset": [
+    0,
+    0.1,
+    0
+   ],
+   "attachment": "Floor"
+  },
+  {
+   "type": "particles",
+   "name": "InnerRunes",
+   "texture": "rune_circle",
+   "orientation": "VelocityPerpendicular",
+   "direction": "Top",
+   "speed": [
+    0.01,
+    0.01
+   ],
+   "spread": [
+    0,
+    0
+   ],
+   "always": true,
+   "rate": 1,
+   "lifetime": [
+    2,
+    2
+   ],
+   "locked": true,
+   "size": 9,
+   "transparency": [
+    [
+     0,
+     1
+    ],
+    [
+     0.2,
+     0.2
+    ],
+    [
+     0.8,
+     0.2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "rotation": [
+    0,
+    360
+   ],
+   "rot_speed": [
+    -45,
+    -45
+   ],
+   "color": "#b8f0ff",
+   "light_emission": 1,
+   "brightness": 2.5,
+   "offset": [
+    0,
+    0.15,
+    0
+   ],
+   "attachment": "Floor2"
+  },
+  {
+   "type": "particles",
+   "name": "Sparks",
+   "texture": "soft_dot",
+   "area": [
+    13,
+    0.2,
+    13
+   ],
+   "shape": "Cylinder",
+   "shape_style": "Surface",
+   "direction": "Top",
+   "spread": [
+    3,
+    3
+   ],
+   "always": true,
+   "rate": 24,
+   "lifetime": [
+    1,
+    1.6
+   ],
+   "speed": [
+    0.2,
+    0.5
+   ],
+   "acceleration": [
+    0,
+    7,
+    0
+   ],
+   "size": [
+    [
+     0,
+     0.35
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "color": "#c8f4ff",
+   "light_emission": 1,
+   "brightness": 3
+  },
+  {
+   "type": "light",
+   "name": "Glow",
+   "kind": "PointLight",
+   "color": "#4cc8ff",
+   "range": 20,
+   "keys": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     2
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "name": "LightningStrike",
+ "duration": 1.2,
+ "about": "A lightning bolt from the sky with three flickers, a ground impact, sparks, smoke and a thunder shake.",
+ "attachments": {
+  "Sky": [
+   0,
+   45,
+   0
+  ],
+  "Ground": [
+   0,
+   0,
+   0
+  ]
+ },
+ "layers": [
+  {
+   "type": "beam",
+   "name": "Bolt",
+   "from": "Sky",
+   "to": "Ground",
+   "texture": "lightning",
+   "width": [
+    3,
+    2
+   ],
+   "texture_mode": "Stretch",
+   "texture_length": 1,
+   "segments": 1,
+   "color": "#d8ecff",
+   "light_emission": 1,
+   "brightness": 6,
+   "enabled": [
+    [
+     0,
+     0.07
+    ],
+    [
+     0.12,
+     0.18
+    ],
+    [
+     0.26,
+     0.34
+    ]
+   ]
+  },
+  {
+   "type": "beam",
+   "name": "BoltGlow",
+   "from": "Sky",
+   "to": "Ground",
+   "texture": "glow",
+   "width": [
+    9,
+    6
+   ],
+   "texture_mode": "Stretch",
+   "segments": 1,
+   "color": "#7fb4ff",
+   "transparency": 0.55,
+   "light_emission": 1,
+   "brightness": 2,
+   "enabled": [
+    [
+     0,
+     0.07
+    ],
+    [
+     0.12,
+     0.18
+    ],
+    [
+     0.26,
+     0.34
+    ]
+   ]
+  },
+  {
+   "type": "particles",
+   "name": "Impact",
+   "attachment": "Ground",
+   "texture": "impact",
+   "burst": [
+    [
+     0,
+     2
+    ],
+    [
+     0.26,
+     1
+    ]
+   ],
+   "lifetime": [
+    0.2,
+    0.25
+   ],
+   "speed": [
+    0,
+    0
+   ],
+   "size": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     11
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#e6f2ff",
+   "light_emission": 1,
+   "brightness": 5
+  },
+  {
+   "type": "particles",
+   "name": "Sparks",
+   "attachment": "Ground",
+   "texture": "spark",
+   "orientation": "VelocityParallel",
+   "spread": [
+    80,
+    80
+   ],
+   "burst": [
+    [
+     0,
+     45
+    ],
+    [
+     0.26,
+     20
+    ]
+   ],
+   "lifetime": [
+    0.3,
+    0.7
+   ],
+   "speed": [
+    20,
+    40
+   ],
+   "drag": 3,
+   "acceleration": [
+    0,
+    -35,
+    0
+   ],
+   "size": [
+    [
+     0,
+     0.35
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "squash": [
+    [
+     0,
+     1.8
+    ],
+    [
+     1,
+     0.6
+    ]
+   ],
+   "color": "#bfe0ff",
+   "light_emission": 1,
+   "brightness": 4
+  },
+  {
+   "type": "particles",
+   "name": "ScorchSmoke",
+   "attachment": "Ground",
+   "texture": "smoke_soft",
+   "burst": [
+    [
+     0.1,
+     10
+    ]
+   ],
+   "lifetime": [
+    1.2,
+    1.8
+   ],
+   "speed": [
+    2,
+    5
+   ],
+   "spread": [
+    50,
+    50
+   ],
+   "acceleration": [
+    0,
+    3,
+    0
+   ],
+   "size": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     7
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0.5
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#3a3d44",
+   "light_emission": 0,
+   "light_influence": 1
+  },
+  {
+   "type": "particles",
+   "name": "Shockwave",
+   "attachment": "Ground",
+   "texture": "ring",
+   "orientation": "VelocityPerpendicular",
+   "direction": "Top",
+   "speed": [
+    0.01,
+    0.01
+   ],
+   "spread": [
+    0,
+    0
+   ],
+   "burst": [
+    [
+     0,
+     1
+    ]
+   ],
+   "lifetime": [
+    0.35,
+    0.35
+   ],
+   "size": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     16
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0.1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#a8d0ff",
+   "light_emission": 1,
+   "brightness": 2,
+   "rotation": [
+    0,
+    0
+   ],
+   "rot_speed": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "light",
+   "name": "Thunderlight",
+   "kind": "PointLight",
+   "color": "#b8d8ff",
+   "range": 60,
+   "keys": [
+    [
+     0,
+     16
+    ],
+    [
+     0.07,
+     2
+    ],
+    [
+     0.12,
+     14
+    ],
+    [
+     0.18,
+     1
+    ],
+    [
+     0.26,
+     12
+    ],
+    [
+     0.6,
+     0
+    ]
+   ]
+  },
+  {
+   "type": "shake",
+   "t": 0,
+   "magnitude": 1.1,
+   "duration": 0.5
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "name": "Wave",
+ "rig": "R15",
+ "priority": "Action",
+ "loop": true,
+ "length": 1.2,
+ "plant_feet": true,
+ "feet": {
+  "Left": [
+   -0.1,
+   0
+  ],
+  "Right": [
+   0.1,
+   0
+  ]
+ },
+ "about": "Friendly wave: the right arm up, the forearm swinging side to side, a small head tilt. Loops; stop it after a second or two.",
+ "keys": [
+  {
+   "t": 0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      -2
+     ],
+     "pos": [
+      0,
+      -0.03,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     0,
+     2
+    ],
+    "Head": [
+     -4,
+     0,
+     6
+    ],
+    "RightUpperArm": [
+     12,
+     0,
+     150
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     25
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "LeftLowerArm": [
+     12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": 0.3,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      -2
+     ],
+     "pos": [
+      0,
+      -0.03,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     0,
+     2
+    ],
+    "Head": [
+     -4,
+     0,
+     6
+    ],
+    "RightUpperArm": [
+     12,
+     0,
+     150
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     -25
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "LeftLowerArm": [
+     12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": 0.6,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      -2
+     ],
+     "pos": [
+      0,
+      -0.03,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     0,
+     2
+    ],
+    "Head": [
+     -4,
+     0,
+     6
+    ],
+    "RightUpperArm": [
+     12,
+     0,
+     150
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     25
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "LeftLowerArm": [
+     12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": 0.9,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      -2
+     ],
+     "pos": [
+      0,
+      -0.03,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     0,
+     2
+    ],
+    "Head": [
+     -4,
+     0,
+     6
+    ],
+    "RightUpperArm": [
+     12,
+     0,
+     150
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     -25
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "LeftLowerArm": [
+     12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": 1.2,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      -2
+     ],
+     "pos": [
+      0,
+      -0.03,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     0,
+     2
+    ],
+    "Head": [
+     -4,
+     0,
+     6
+    ],
+    "RightUpperArm": [
+     12,
+     0,
+     150
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     25
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "LeftLowerArm": [
+     12,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

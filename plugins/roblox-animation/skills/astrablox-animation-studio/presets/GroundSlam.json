@@ -1,0 +1,255 @@
+{
+ "name": "GroundSlam",
+ "rig": "R15",
+ "priority": "Action2",
+ "loop": false,
+ "length": 1.1,
+ "plant_feet": true,
+ "feet": {
+  "Left": [
+   -0.35,
+   -0.2
+  ],
+  "Right": [
+   0.35,
+   0.1
+  ]
+ },
+ "about": "Heavy two-fisted ground slam: rise up and arch back, then crash down into a deep crouch. Impact marker when the fists hit the ground.",
+ "keys": [
+  {
+   "t": 0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.1,
+      0
+     ]
+    },
+    "RightUpperArm": [
+     4,
+     0,
+     6
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     10,
+     0,
+     0
+    ]
+   },
+   "label": "stand"
+  },
+  {
+   "t": 0.32,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      10,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      0.1,
+      0.15
+     ]
+    },
+    "UpperTorso": [
+     22,
+     0,
+     0
+    ],
+    "Head": [
+     -15,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     178,
+     -15,
+     25
+    ],
+    "LeftUpperArm": [
+     178,
+     15,
+     -25
+    ],
+    "RightLowerArm": [
+     40,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     40,
+     0,
+     0
+    ]
+   },
+   "label": "rise",
+   "ease": "CubicV2",
+   "dir": "In"
+  },
+  {
+   "t": 0.44,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      -24,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.85,
+      0.3
+     ]
+    },
+    "UpperTorso": [
+     -36,
+     0,
+     0
+    ],
+    "Head": [
+     30,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     52,
+     25,
+     10
+    ],
+    "LeftUpperArm": [
+     52,
+     -25,
+     -10
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     10,
+     0,
+     0
+    ]
+   },
+   "label": "slam",
+   "marker": "Impact",
+   "dir": "Out"
+  },
+  {
+   "t": 0.75,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      -22,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.8,
+      0.3
+     ]
+    },
+    "UpperTorso": [
+     -34,
+     0,
+     0
+    ],
+    "Head": [
+     26,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     50,
+     25,
+     12
+    ],
+    "LeftUpperArm": [
+     50,
+     -25,
+     -12
+    ],
+    "RightLowerArm": [
+     14,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     14,
+     0,
+     0
+    ]
+   },
+   "label": "hold"
+  },
+  {
+   "t": 1.1,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.1,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     0,
+     0
+    ],
+    "Head": [
+     0,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     4,
+     0,
+     6
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     10,
+     0,
+     0
+    ]
+   },
+   "label": "stand"
+  }
+ ]
+}

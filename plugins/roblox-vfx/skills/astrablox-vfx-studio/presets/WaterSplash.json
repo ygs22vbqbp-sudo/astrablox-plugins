@@ -1,0 +1,220 @@
+{
+ "name": "WaterSplash",
+ "duration": 1.2,
+ "about": "A water splash: droplets thrown up and falling back, fine spray, and ripples spreading on the surface.",
+ "layers": [
+  {
+   "type": "particles",
+   "name": "Droplets",
+   "texture": "droplet",
+   "orientation": "VelocityParallel",
+   "spread": [
+    35,
+    35
+   ],
+   "burst": [
+    [
+     0,
+     45
+    ]
+   ],
+   "lifetime": [
+    0.6,
+    1.0
+   ],
+   "speed": [
+    14,
+    26
+   ],
+   "acceleration": [
+    0,
+    -55,
+    0
+   ],
+   "size": [
+    [
+     0,
+     0.5
+    ],
+    [
+     1,
+     0.3
+    ]
+   ],
+   "color": "#dff4ff",
+   "transparency": [
+    [
+     0,
+     0.1
+    ],
+    [
+     1,
+     0.5
+    ]
+   ],
+   "light_emission": 0.4,
+   "light_influence": 0.8
+  },
+  {
+   "type": "particles",
+   "name": "Spray",
+   "texture": "smoke_soft",
+   "spread": [
+    40,
+    40
+   ],
+   "burst": [
+    [
+     0,
+     12
+    ]
+   ],
+   "lifetime": [
+    0.5,
+    0.8
+   ],
+   "speed": [
+    6,
+    12
+   ],
+   "drag": 4,
+   "size": [
+    [
+     0,
+     1.5
+    ],
+    [
+     1,
+     4.5
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0.5
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#f2fbff",
+   "light_emission": 0.3,
+   "light_influence": 0.8
+  },
+  {
+   "type": "particles",
+   "name": "Ripple1",
+   "attachment": "Core",
+   "texture": "ring",
+   "orientation": "VelocityPerpendicular",
+   "direction": "Top",
+   "speed": [
+    0.01,
+    0.01
+   ],
+   "spread": [
+    0,
+    0
+   ],
+   "burst": [
+    [
+     0,
+     1
+    ]
+   ],
+   "lifetime": [
+    0.7,
+    0.7
+   ],
+   "size": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0.1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#e6f7ff",
+   "light_emission": 1,
+   "brightness": 2,
+   "rotation": [
+    0,
+    0
+   ],
+   "rot_speed": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "particles",
+   "name": "Ripple2",
+   "attachment": "Core",
+   "texture": "ring",
+   "orientation": "VelocityPerpendicular",
+   "direction": "Top",
+   "speed": [
+    0.01,
+    0.01
+   ],
+   "spread": [
+    0,
+    0
+   ],
+   "burst": [
+    [
+     0.18,
+     1
+    ]
+   ],
+   "lifetime": [
+    0.8,
+    0.8
+   ],
+   "size": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     14
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0.1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#e6f7ff",
+   "light_emission": 1,
+   "brightness": 2,
+   "rotation": [
+    0,
+    0
+   ],
+   "rot_speed": [
+    0,
+    0
+   ]
+  }
+ ]
+}

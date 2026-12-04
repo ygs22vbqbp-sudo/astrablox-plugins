@@ -1,0 +1,307 @@
+{
+ "name": "SwordSlash1",
+ "rig": "R15",
+ "loop": false,
+ "priority": "Action",
+ "length": 0.62,
+ "about": "Right-handed horizontal sword slash, first hit of a combo: wind-up, fast strike (Hit marker), follow-through, recovery.",
+ "base": {
+  "LowerTorso": {
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "pos": [
+    0,
+    -0.18,
+    0
+   ]
+  }
+ },
+ "keys": [
+  {
+   "t": 0,
+   "label": "ready",
+   "pose": {
+    "RightUpperArm": [
+     15,
+     0,
+     25
+    ],
+    "RightLowerArm": [
+     50,
+     0,
+     0
+    ],
+    "LeftUpperArm": [
+     15,
+     0,
+     -15
+    ],
+    "LeftLowerArm": [
+     40,
+     0,
+     0
+    ],
+    "UpperTorso": [
+     0,
+     0,
+     0
+    ],
+    "Head": [
+     0,
+     0,
+     0
+    ]
+   },
+   "feet": {
+    "Left": [
+     -0.15,
+     -0.45
+    ],
+    "Right": [
+     0.15,
+     0.35
+    ]
+   }
+  },
+  {
+   "t": 0.16,
+   "label": "wind-up",
+   "ease": "Linear",
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      -28,
+      0
+     ],
+     "pos": [
+      0,
+      -0.25,
+      0
+     ]
+    },
+    "UpperTorso": [
+     5,
+     -24,
+     0
+    ],
+    "Head": [
+     0,
+     40,
+     0
+    ],
+    "RightUpperArm": [
+     15,
+     -55,
+     85
+    ],
+    "RightLowerArm": [
+     65,
+     0,
+     0
+    ],
+    "LeftUpperArm": [
+     45,
+     20,
+     -20
+    ],
+    "LeftLowerArm": [
+     55,
+     0,
+     0
+    ]
+   },
+   "feet": {
+    "Left": [
+     -0.15,
+     -0.45
+    ],
+    "Right": [
+     0.15,
+     0.35
+    ]
+   }
+  },
+  {
+   "t": 0.26,
+   "label": "strike",
+   "dir": "Out",
+   "marker": "Hit",
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      32,
+      0
+     ],
+     "pos": [
+      0,
+      -0.3,
+      0
+     ]
+    },
+    "UpperTorso": [
+     -8,
+     28,
+     0
+    ],
+    "Head": [
+     0,
+     -45,
+     0
+    ],
+    "RightUpperArm": [
+     12,
+     110,
+     88
+    ],
+    "RightLowerArm": [
+     12,
+     0,
+     0
+    ],
+    "LeftUpperArm": [
+     -25,
+     0,
+     -25
+    ],
+    "LeftLowerArm": [
+     60,
+     0,
+     0
+    ]
+   },
+   "feet": {
+    "Left": [
+     -0.15,
+     -0.45
+    ],
+    "Right": [
+     0.15,
+     0.35
+    ]
+   }
+  },
+  {
+   "t": 0.36,
+   "label": "follow-through",
+   "dir": "InOut",
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      42,
+      0
+     ],
+     "pos": [
+      0,
+      -0.3,
+      0
+     ]
+    },
+    "UpperTorso": [
+     -5,
+     34,
+     0
+    ],
+    "Head": [
+     0,
+     -50,
+     0
+    ],
+    "RightUpperArm": [
+     5,
+     122,
+     72
+    ],
+    "RightLowerArm": [
+     35,
+     0,
+     0
+    ],
+    "LeftUpperArm": [
+     -20,
+     0,
+     -30
+    ],
+    "LeftLowerArm": [
+     50,
+     0,
+     0
+    ]
+   },
+   "feet": {
+    "Left": [
+     -0.15,
+     -0.45
+    ],
+    "Right": [
+     0.15,
+     0.35
+    ]
+   }
+  },
+  {
+   "t": 0.62,
+   "label": "recover",
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.18,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     0,
+     0
+    ],
+    "Head": [
+     0,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     15,
+     0,
+     25
+    ],
+    "RightLowerArm": [
+     50,
+     0,
+     0
+    ],
+    "LeftUpperArm": [
+     15,
+     0,
+     -15
+    ],
+    "LeftLowerArm": [
+     40,
+     0,
+     0
+    ]
+   },
+   "feet": {
+    "Left": [
+     -0.15,
+     -0.45
+    ],
+    "Right": [
+     0.15,
+     0.35
+    ]
+   }
+  }
+ ],
+ "plant_feet": true
+}

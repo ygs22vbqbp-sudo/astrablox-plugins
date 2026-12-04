@@ -1,0 +1,203 @@
+{
+ "name": "PickUp",
+ "rig": "R15",
+ "priority": "Action",
+ "loop": false,
+ "length": 1.0,
+ "plant_feet": true,
+ "feet": {
+  "Left": [
+   -0.25,
+   -0.2
+  ],
+  "Right": [
+   0.25,
+   0.15
+  ]
+ },
+ "about": "Crouch down, reach to the floor in front, grab (Grab marker), and stand back up holding it close.",
+ "keys": [
+  {
+   "t": 0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    "RightUpperArm": [
+     4,
+     0,
+     6
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     10,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": 0.4,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      -25,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -1.0,
+      0.35
+     ]
+    },
+    "UpperTorso": [
+     -30,
+     0,
+     0
+    ],
+    "Head": [
+     25,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     62,
+     0,
+     8
+    ],
+    "LeftUpperArm": [
+     34,
+     0,
+     -10
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     20,
+     0,
+     0
+    ]
+   },
+   "label": "reach",
+   "marker": "Grab"
+  },
+  {
+   "t": 0.55,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      -24,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.98,
+      0.35
+     ]
+    },
+    "UpperTorso": [
+     -28,
+     0,
+     0
+    ],
+    "Head": [
+     22,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     58,
+     0,
+     8
+    ],
+    "LeftUpperArm": [
+     34,
+     0,
+     -10
+    ],
+    "RightLowerArm": [
+     30,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     20,
+     0,
+     0
+    ]
+   },
+   "label": "grab"
+  },
+  {
+   "t": 1.0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     0,
+     0
+    ],
+    "Head": [
+     6,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     20,
+     20,
+     5
+    ],
+    "RightLowerArm": [
+     95,
+     0,
+     0
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "LeftLowerArm": [
+     10,
+     0,
+     0
+    ]
+   },
+   "label": "hold"
+  }
+ ]
+}

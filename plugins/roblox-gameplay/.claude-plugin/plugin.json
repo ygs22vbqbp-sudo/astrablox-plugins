@@ -1,0 +1,23 @@
+{
+  "name": "roblox-gameplay",
+  "version": "1.0.0",
+  "description": "Roblox gameplay: melee combat, guns, NPCs and bosses, and vehicles.",
+  "author": {
+    "name": "AstraBlox",
+    "url": "https://astrablox.one"
+  },
+  "homepage": "https://astrablox.one",
+  "repository": "https://github.com/ygs22vbqbp-sudo/astrablox-plugins",
+  "license": "LicenseRef-AstraBlox",
+  "privacyPolicyUrl": "https://astrablox.one/privacy",
+  "keywords": [
+    "roblox",
+    "astrablox",
+    "combat",
+    "npc",
+    "boss",
+    "vehicle",
+    "shooter"
+  ],
+  "skills": "./skills/"
+}

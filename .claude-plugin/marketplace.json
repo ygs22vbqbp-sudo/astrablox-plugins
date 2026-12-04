@@ -1,0 +1,79 @@
+{
+  "name": "astrablox",
+  "owner": {
+    "name": "AstraBlox",
+    "url": "https://astrablox.one"
+  },
+  "metadata": {
+    "description": "AstraBlox plugins for building Roblox games with Claude Code: the AstraBlox connector, the official Roblox Studio MCP and one skill pack per area.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "roblox-builder",
+      "source": "./plugins/roblox-builder",
+      "description": "Build Roblox games with AstraBlox and the official Roblox Studio MCP: plan, build, script, playtest and fix.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "roblox-ui",
+      "source": "./plugins/roblox-ui",
+      "description": "Roblox game UI: HUDs, shops, inventories, menus, settings and loading screens that work on PC, phone and console.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "roblox-worlds",
+      "source": "./plugins/roblox-worlds",
+      "description": "Roblox maps and worlds: terrain, biomes, whole worlds with paths, zones and landmarks.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "roblox-vfx",
+      "source": "./plugins/roblox-vfx",
+      "description": "Roblox VFX and lighting: particles, beams, magic, explosions, weather and lighting looks, with ready presets.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "roblox-animation",
+      "source": "./plugins/roblox-animation",
+      "description": "Roblox character animation: R15/R6 KeyframeSequences for attacks, emotes, walk and run cycles, plus rigging.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "roblox-audio",
+      "source": "./plugins/roblox-audio",
+      "description": "Roblox sound: music, sound effects and 3D sound placement that makes a game feel alive.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "roblox-gameplay",
+      "source": "./plugins/roblox-gameplay",
+      "description": "Roblox gameplay: melee combat, guns, NPCs and bosses, and vehicles.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "roblox-systems",
+      "source": "./plugins/roblox-systems",
+      "description": "Roblox game systems: saving data, purchases, live events and analytics, anti-exploit networking and clean Luau structure.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "roblox-genres",
+      "source": "./plugins/roblox-genres",
+      "description": "Roblox game loops by genre: obby, tycoon and simulator, horror and survival, RPG, roleplay, dungeons and tower defense.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "roblox-quality",
+      "source": "./plugins/roblox-quality",
+      "description": "Roblox testing and performance: automated playtests, finding errors, lag, memory and mobile performance.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "roblox-3d",
+      "source": "./plugins/roblox-3d",
+      "description": "Custom 3D models for Roblox made in Blender: clean meshes, PBR textures and the right stud scale.",
+      "version": "1.0.0"
+    }
+  ]
+}

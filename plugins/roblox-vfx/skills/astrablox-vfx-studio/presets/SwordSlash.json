@@ -1,0 +1,195 @@
+{
+ "name": "SwordSlash",
+ "duration": 0.6,
+ "about": "A fast sword slash: a bright arc, a soft afterglow, sparks thrown forward and a short flash.",
+ "layers": [
+  {
+   "type": "particles",
+   "name": "Arc",
+   "texture": "slash",
+   "burst": [
+    [
+     0,
+     1
+    ]
+   ],
+   "lifetime": [
+    0.22,
+    0.22
+   ],
+   "speed": [
+    0,
+    0
+   ],
+   "rotation": [
+    -25,
+    -25
+   ],
+   "rot_speed": [
+    -120,
+    -120
+   ],
+   "size": [
+    [
+     0,
+     4
+    ],
+    [
+     0.4,
+     10
+    ],
+    [
+     1,
+     11
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": [
+    [
+     0,
+     "#ffffff"
+    ],
+    [
+     1,
+     "#7fe6ff"
+    ]
+   ],
+   "light_emission": 1,
+   "brightness": 4,
+   "zoffset": 1
+  },
+  {
+   "type": "particles",
+   "name": "Afterglow",
+   "texture": "slash",
+   "burst": [
+    [
+     0.02,
+     1
+    ]
+   ],
+   "lifetime": [
+    0.35,
+    0.35
+   ],
+   "speed": [
+    0,
+    0
+   ],
+   "rotation": [
+    -25,
+    -25
+   ],
+   "rot_speed": [
+    -60,
+    -60
+   ],
+   "size": [
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     13
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0.5
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#3fb8ff",
+   "light_emission": 1,
+   "brightness": 2
+  },
+  {
+   "type": "particles",
+   "name": "Sparks",
+   "texture": "spark",
+   "orientation": "VelocityParallel",
+   "direction": "Front",
+   "spread": [
+    30,
+    30
+   ],
+   "burst": [
+    [
+     0.03,
+     22
+    ]
+   ],
+   "lifetime": [
+    0.2,
+    0.45
+   ],
+   "speed": [
+    25,
+    45
+   ],
+   "drag": 4,
+   "size": [
+    [
+     0,
+     0.3
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "squash": [
+    [
+     0,
+     1.6
+    ],
+    [
+     1,
+     0.6
+    ]
+   ],
+   "color": "#cff6ff",
+   "light_emission": 1,
+   "brightness": 4
+  },
+  {
+   "type": "light",
+   "name": "Light",
+   "kind": "PointLight",
+   "color": "#8fe0ff",
+   "range": 14,
+   "keys": [
+    [
+     0,
+     0
+    ],
+    [
+     0.03,
+     6
+    ],
+    [
+     0.3,
+     0
+    ]
+   ]
+  }
+ ]
+}

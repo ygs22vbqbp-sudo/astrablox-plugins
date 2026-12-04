@@ -1,0 +1,156 @@
+{
+ "name": "HitReact",
+ "rig": "R15",
+ "priority": "Action3",
+ "loop": false,
+ "length": 0.42,
+ "plant_feet": true,
+ "feet": {
+  "Left": [
+   -0.1,
+   0
+  ],
+  "Right": [
+   0.1,
+   0
+  ]
+ },
+ "about": "Getting hit from the front: the head and chest snap back, the arms fly out, then the body recovers.",
+ "keys": [
+  {
+   "t": 0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    "RightUpperArm": [
+     4,
+     0,
+     6
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     10,
+     0,
+     0
+    ]
+   },
+   "ease": "Linear"
+  },
+  {
+   "t": 0.06,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      10,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.15,
+      0.2
+     ]
+    },
+    "UpperTorso": [
+     22,
+     6,
+     0
+    ],
+    "Head": [
+     28,
+     8,
+     6
+    ],
+    "RightUpperArm": [
+     30,
+     0,
+     45
+    ],
+    "LeftUpperArm": [
+     20,
+     0,
+     -50
+    ],
+    "RightLowerArm": [
+     30,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     20,
+     0,
+     0
+    ]
+   },
+   "label": "impact",
+   "dir": "Out"
+  },
+  {
+   "t": 0.42,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     0,
+     0
+    ],
+    "Head": [
+     0,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     4,
+     0,
+     6
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     10,
+     0,
+     0
+    ]
+   },
+   "label": "recover"
+  }
+ ]
+}

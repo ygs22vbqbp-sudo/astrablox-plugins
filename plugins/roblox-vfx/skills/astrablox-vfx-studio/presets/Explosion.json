@@ -1,0 +1,352 @@
+{
+ "name": "Explosion",
+ "duration": 2.0,
+ "about": "Big fiery explosion: white flash, rolling fireball, flying embers, a smoke column, a ground shockwave and a hard camera shake.",
+ "layers": [
+  {
+   "type": "particles",
+   "name": "Flash",
+   "texture": "glow",
+   "burst": [
+    [
+     0,
+     3
+    ]
+   ],
+   "lifetime": [
+    0.18,
+    0.18
+   ],
+   "speed": [
+    0,
+    0
+   ],
+   "size": [
+    [
+     0,
+     8.4
+    ],
+    [
+     1,
+     14
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#fff4d6",
+   "light_emission": 1,
+   "brightness": 5,
+   "zoffset": 2
+  },
+  {
+   "type": "particles",
+   "name": "Fireball",
+   "texture": "explosion_flipbook",
+   "flipbook": {
+    "layout": "Grid4x4",
+    "mode": "OneShot",
+    "fps": [
+     18,
+     24
+    ]
+   },
+   "shape": "Sphere",
+   "burst": [
+    [
+     0.02,
+     22
+    ]
+   ],
+   "lifetime": [
+    0.7,
+    1.0
+   ],
+   "speed": [
+    6,
+    14
+   ],
+   "drag": 5,
+   "acceleration": [
+    0,
+    5,
+    0
+   ],
+   "size": [
+    [
+     0,
+     3
+    ],
+    [
+     0.3,
+     7
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0
+    ],
+    [
+     0.7,
+     0.3
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": [
+    [
+     0,
+     "#fff3b0"
+    ],
+    [
+     0.3,
+     "#ff9a2a"
+    ],
+    [
+     0.7,
+     "#d23a0c"
+    ],
+    [
+     1,
+     "#2a0d05"
+    ]
+   ],
+   "rotation": [
+    0,
+    360
+   ],
+   "rot_speed": [
+    -40,
+    40
+   ],
+   "light_emission": 0.9,
+   "brightness": 2.2
+  },
+  {
+   "type": "particles",
+   "name": "Embers",
+   "texture": "spark",
+   "orientation": "VelocityParallel",
+   "burst": [
+    [
+     0.03,
+     70
+    ]
+   ],
+   "lifetime": [
+    0.6,
+    1.4
+   ],
+   "speed": [
+    25,
+    55
+   ],
+   "drag": 2.5,
+   "acceleration": [
+    0,
+    -40,
+    0
+   ],
+   "size": [
+    [
+     0,
+     0.5
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "squash": [
+    [
+     0,
+     1.6
+    ],
+    [
+     1,
+     0.6
+    ]
+   ],
+   "color": [
+    [
+     0,
+     "#fff0a0"
+    ],
+    [
+     1,
+     "#ff6a1a"
+    ]
+   ],
+   "light_emission": 1,
+   "brightness": 3
+  },
+  {
+   "type": "particles",
+   "name": "SmokeColumn",
+   "texture": "smoke_flipbook",
+   "flipbook": {
+    "layout": "Grid4x4",
+    "mode": "OneShot",
+    "fps": [
+     10,
+     14
+    ]
+   },
+   "burst": [
+    [
+     0.25,
+     18
+    ]
+   ],
+   "lifetime": [
+    2.0,
+    3.0
+   ],
+   "speed": [
+    4,
+    10
+   ],
+   "drag": 1.5,
+   "acceleration": [
+    0,
+    4,
+    0
+   ],
+   "spread": [
+    40,
+    40
+   ],
+   "size": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     13
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0.35
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": [
+    [
+     0,
+     "#3b2e28"
+    ],
+    [
+     1,
+     "#141214"
+    ]
+   ],
+   "light_emission": 0,
+   "light_influence": 1,
+   "zoffset": -1
+  },
+  {
+   "type": "particles",
+   "name": "Shockwave",
+   "attachment": "Core",
+   "texture": "ring",
+   "orientation": "VelocityPerpendicular",
+   "direction": "Top",
+   "speed": [
+    0.01,
+    0.01
+   ],
+   "spread": [
+    0,
+    0
+   ],
+   "burst": [
+    [
+     0.02,
+     1
+    ]
+   ],
+   "lifetime": [
+    0.5,
+    0.5
+   ],
+   "size": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     26
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0.1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#ffb066",
+   "light_emission": 1,
+   "brightness": 2,
+   "rotation": [
+    0,
+    0
+   ],
+   "rot_speed": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "light",
+   "name": "Light",
+   "kind": "PointLight",
+   "color": "#ff9440",
+   "range": 40,
+   "keys": [
+    [
+     0,
+     0
+    ],
+    [
+     0.03,
+     14
+    ],
+    [
+     0.9,
+     0
+    ]
+   ]
+  },
+  {
+   "type": "shake",
+   "t": 0,
+   "magnitude": 1.6,
+   "duration": 0.6
+  }
+ ]
+}

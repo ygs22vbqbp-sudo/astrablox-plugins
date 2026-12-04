@@ -1,0 +1,23 @@
+{
+  "name": "roblox-genres",
+  "version": "1.0.0",
+  "description": "Roblox game loops by genre: obby, tycoon and simulator, horror and survival, RPG, roleplay, dungeons and tower defense.",
+  "author": {
+    "name": "AstraBlox",
+    "url": "https://astrablox.one"
+  },
+  "homepage": "https://astrablox.one",
+  "repository": "https://github.com/ygs22vbqbp-sudo/astrablox-plugins",
+  "license": "LicenseRef-AstraBlox",
+  "privacyPolicyUrl": "https://astrablox.one/privacy",
+  "keywords": [
+    "roblox",
+    "astrablox",
+    "obby",
+    "tycoon",
+    "simulator",
+    "horror",
+    "rpg"
+  ],
+  "skills": "./skills/"
+}

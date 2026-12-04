@@ -1,0 +1,243 @@
+{
+ "name": "GroundSlam",
+ "duration": 1.4,
+ "about": "A heavy ground slam: impact flash, rock chunks thrown up, a dust wave rolling outward, a shockwave ring and a big shake.",
+ "layers": [
+  {
+   "type": "particles",
+   "name": "ImpactFlash",
+   "texture": "glow",
+   "burst": [
+    [
+     0,
+     3
+    ]
+   ],
+   "lifetime": [
+    0.12,
+    0.12
+   ],
+   "speed": [
+    0,
+    0
+   ],
+   "size": [
+    [
+     0,
+     5.3999999999999995
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#fff0d8",
+   "light_emission": 1,
+   "brightness": 5,
+   "zoffset": 2
+  },
+  {
+   "type": "particles",
+   "name": "Rocks",
+   "texture": "soft_dot",
+   "spread": [
+    55,
+    55
+   ],
+   "burst": [
+    [
+     0,
+     30
+    ]
+   ],
+   "lifetime": [
+    0.8,
+    1.2
+   ],
+   "speed": [
+    18,
+    32
+   ],
+   "acceleration": [
+    0,
+    -60,
+    0
+   ],
+   "size": [
+    [
+     0,
+     0.8
+    ],
+    [
+     1,
+     0.6
+    ]
+   ],
+   "color": [
+    [
+     0,
+     "#8a7560"
+    ],
+    [
+     1,
+     "#4a3c30"
+    ]
+   ],
+   "light_emission": 0,
+   "light_influence": 1,
+   "rotation": [
+    0,
+    360
+   ],
+   "rot_speed": [
+    -200,
+    200
+   ]
+  },
+  {
+   "type": "particles",
+   "name": "DustWave",
+   "texture": "smoke_soft",
+   "area": [
+    3,
+    0.2,
+    3
+   ],
+   "shape": "Cylinder",
+   "shape_style": "Surface",
+   "shape_in_out": "Outward",
+   "burst": [
+    [
+     0.02,
+     36
+    ]
+   ],
+   "lifetime": [
+    0.9,
+    1.4
+   ],
+   "speed": [
+    14,
+    22
+   ],
+   "drag": 3,
+   "size": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0.3
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#9b8a76",
+   "light_emission": 0,
+   "light_influence": 1
+  },
+  {
+   "type": "particles",
+   "name": "Shockwave",
+   "attachment": "Core",
+   "texture": "ring",
+   "orientation": "VelocityPerpendicular",
+   "direction": "Top",
+   "speed": [
+    0.01,
+    0.01
+   ],
+   "spread": [
+    0,
+    0
+   ],
+   "burst": [
+    [
+     0,
+     1
+    ]
+   ],
+   "lifetime": [
+    0.45,
+    0.45
+   ],
+   "size": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     30
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     0.1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#ffe2b0",
+   "light_emission": 1,
+   "brightness": 2,
+   "rotation": [
+    0,
+    0
+   ],
+   "rot_speed": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "light",
+   "name": "Light",
+   "kind": "PointLight",
+   "color": "#ffd9a0",
+   "range": 26,
+   "keys": [
+    [
+     0,
+     0
+    ],
+    [
+     0.02,
+     8
+    ],
+    [
+     0.4,
+     0
+    ]
+   ]
+  },
+  {
+   "type": "shake",
+   "t": 0,
+   "magnitude": 2.0,
+   "duration": 0.55
+  }
+ ]
+}

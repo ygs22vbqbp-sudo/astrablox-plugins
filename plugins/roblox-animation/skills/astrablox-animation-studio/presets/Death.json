@@ -1,0 +1,351 @@
+{
+ "name": "Death",
+ "rig": "R15",
+ "priority": "Action4",
+ "loop": false,
+ "length": 1.5,
+ "about": "Death: stagger back, the knees buckle, and the body falls onto its back with a small bounce. Ends lying on the floor; keep the last pose.",
+ "keys": [
+  {
+   "t": 0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    "RightUpperArm": [
+     4,
+     0,
+     6
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     10,
+     0,
+     0
+    ]
+   },
+   "label": "hit",
+   "plant": true
+  },
+  {
+   "t": 0.2,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      12,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.1,
+      0.25
+     ]
+    },
+    "UpperTorso": [
+     16,
+     0,
+     0
+    ],
+    "Head": [
+     20,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     20,
+     0,
+     40
+    ],
+    "LeftUpperArm": [
+     20,
+     0,
+     -40
+    ],
+    "RightLowerArm": [
+     30,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     30,
+     0,
+     0
+    ]
+   },
+   "label": "stagger",
+   "plant": true
+  },
+  {
+   "t": 0.6,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      22,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.75,
+      0.45
+     ]
+    },
+    "UpperTorso": [
+     10,
+     0,
+     0
+    ],
+    "Head": [
+     10,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     30,
+     0,
+     30
+    ],
+    "LeftUpperArm": [
+     30,
+     0,
+     -30
+    ],
+    "RightLowerArm": [
+     40,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     40,
+     0,
+     0
+    ]
+   },
+   "label": "buckle",
+   "plant": true,
+   "ease": "CubicV2",
+   "dir": "In"
+  },
+  {
+   "t": 0.85,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      50,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.65,
+      0.95
+     ]
+    },
+    "UpperTorso": [
+     4,
+     0,
+     0
+    ],
+    "Head": [
+     0,
+     5,
+     0
+    ],
+    "RightUpperArm": [
+     10,
+     0,
+     55
+    ],
+    "LeftUpperArm": [
+     10,
+     0,
+     -55
+    ],
+    "RightLowerArm": [
+     30,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     30,
+     0,
+     0
+    ],
+    "RightUpperLeg": [
+     60,
+     0,
+     8
+    ],
+    "LeftUpperLeg": [
+     45,
+     0,
+     -8
+    ],
+    "RightLowerLeg": [
+     -70,
+     0,
+     0
+    ],
+    "LeftLowerLeg": [
+     -45,
+     0,
+     0
+    ]
+   },
+   "label": "tip",
+   "ease": "Linear"
+  },
+  {
+   "t": 1.05,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      88,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -2.05,
+      1.2
+     ]
+    },
+    "UpperTorso": [
+     0,
+     0,
+     0
+    ],
+    "Head": [
+     -10,
+     10,
+     0
+    ],
+    "RightUpperArm": [
+     0,
+     0,
+     70
+    ],
+    "LeftUpperArm": [
+     0,
+     0,
+     -70
+    ],
+    "RightLowerArm": [
+     20,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     20,
+     0,
+     0
+    ],
+    "RightUpperLeg": [
+     30,
+     0,
+     8
+    ],
+    "LeftUpperLeg": [
+     10,
+     0,
+     -8
+    ],
+    "RightLowerLeg": [
+     -40,
+     0,
+     0
+    ],
+    "LeftLowerLeg": [
+     -10,
+     0,
+     0
+    ]
+   },
+   "label": "fall",
+   "ease": "Bounce",
+   "dir": "Out"
+  },
+  {
+   "t": 1.5,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      88,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -2.05,
+      1.2
+     ]
+    },
+    "Head": [
+     -10,
+     25,
+     0
+    ],
+    "RightUpperArm": [
+     0,
+     0,
+     75
+    ],
+    "LeftUpperArm": [
+     0,
+     0,
+     -75
+    ],
+    "RightLowerArm": [
+     15,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     15,
+     0,
+     0
+    ],
+    "RightUpperLeg": [
+     28,
+     0,
+     8
+    ],
+    "LeftUpperLeg": [
+     8,
+     0,
+     -8
+    ],
+    "RightLowerLeg": [
+     -40,
+     0,
+     0
+    ],
+    "LeftLowerLeg": [
+     -8,
+     0,
+     0
+    ]
+   },
+   "label": "rest"
+  }
+ ]
+}

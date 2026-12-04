@@ -1,0 +1,154 @@
+{
+ "name": "Dodge",
+ "rig": "R15",
+ "priority": "Action",
+ "loop": false,
+ "length": 0.5,
+ "plant_feet": true,
+ "about": "Quick dodge to the left: a low lean and sidestep with the arms out for balance. Move the character with a short impulse at the same time.",
+ "keys": [
+  {
+   "t": 0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.1,
+      0
+     ]
+    },
+    "RightUpperArm": [
+     4,
+     0,
+     6
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     10,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": 0.12,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      -8,
+      0,
+      18
+     ],
+     "pos": [
+      -0.5,
+      -0.55,
+      0
+     ]
+    },
+    "UpperTorso": [
+     -10,
+     0,
+     10
+    ],
+    "Head": [
+     0,
+     0,
+     -18
+    ],
+    "RightUpperArm": [
+     20,
+     0,
+     50
+    ],
+    "LeftUpperArm": [
+     30,
+     0,
+     -20
+    ],
+    "RightLowerArm": [
+     30,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     50,
+     0,
+     0
+    ]
+   },
+   "label": "lean",
+   "feet": {
+    "Left": [
+     -0.9,
+     0
+    ],
+    "Right": [
+     0.4,
+     0
+    ]
+   },
+   "dir": "Out"
+  },
+  {
+   "t": 0.5,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.1,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     0,
+     0
+    ],
+    "Head": [
+     0,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     4,
+     0,
+     6
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     10,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

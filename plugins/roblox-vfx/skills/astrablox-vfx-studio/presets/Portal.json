@@ -1,0 +1,209 @@
+{
+ "name": "Portal",
+ "duration": 2.0,
+ "loop": true,
+ "about": "A swirling magic portal that stays open until stopped: spinning vortex, a bright rim, motes pulled into the centre and a steady glow.",
+ "attachments": {
+  "Core": [
+   0,
+   6,
+   0
+  ]
+ },
+ "layers": [
+  {
+   "type": "particles",
+   "name": "Vortex",
+   "texture": "swirl",
+   "always": true,
+   "rate": 3,
+   "lifetime": [
+    1.4,
+    1.4
+   ],
+   "speed": [
+    0,
+    0
+   ],
+   "locked": true,
+   "size": [
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     1
+    ],
+    [
+     0.3,
+     0.45
+    ],
+    [
+     0.7,
+     0.45
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "rotation": [
+    0,
+    360
+   ],
+   "rot_speed": [
+    140,
+    160
+   ],
+   "color": [
+    [
+     0,
+     "#c58bff"
+    ],
+    [
+     1,
+     "#5a2cff"
+    ]
+   ],
+   "light_emission": 1,
+   "brightness": 1
+  },
+  {
+   "type": "particles",
+   "name": "Rim",
+   "texture": "ring",
+   "always": true,
+   "rate": 4,
+   "lifetime": [
+    1,
+    1
+   ],
+   "speed": [
+    0,
+    0
+   ],
+   "locked": true,
+   "size": [
+    [
+     0,
+     11
+    ],
+    [
+     1,
+     11.5
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     1
+    ],
+    [
+     0.25,
+     0.1
+    ],
+    [
+     0.75,
+     0.1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "rotation": [
+    0,
+    360
+   ],
+   "rot_speed": [
+    -40,
+    -40
+   ],
+   "color": "#e3c6ff",
+   "light_emission": 1,
+   "brightness": 1.5
+  },
+  {
+   "type": "particles",
+   "name": "Motes",
+   "area": [
+    12,
+    12,
+    0.5
+   ],
+   "offset": [
+    0,
+    6,
+    0
+   ],
+   "shape": "Sphere",
+   "shape_style": "Surface",
+   "shape_in_out": "Inward",
+   "always": true,
+   "rate": 40,
+   "lifetime": [
+    0.9,
+    1.1
+   ],
+   "speed": [
+    5,
+    6
+   ],
+   "size": [
+    [
+     0,
+     0.4
+    ],
+    [
+     1,
+     0.05
+    ]
+   ],
+   "transparency": [
+    [
+     0,
+     1
+    ],
+    [
+     0.2,
+     0
+    ],
+    [
+     1,
+     0.3
+    ]
+   ],
+   "color": "#f2e2ff",
+   "light_emission": 1,
+   "brightness": 3
+  },
+  {
+   "type": "light",
+   "name": "Glow",
+   "kind": "PointLight",
+   "color": "#9b5cff",
+   "range": 22,
+   "keys": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ]
+  }
+ ]
+}

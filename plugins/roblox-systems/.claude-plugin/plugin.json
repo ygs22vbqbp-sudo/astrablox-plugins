@@ -1,0 +1,22 @@
+{
+  "name": "roblox-systems",
+  "version": "1.0.0",
+  "description": "Roblox game systems: saving data, purchases, live events and analytics, anti-exploit networking and clean Luau structure.",
+  "author": {
+    "name": "AstraBlox",
+    "url": "https://astrablox.one"
+  },
+  "homepage": "https://astrablox.one",
+  "repository": "https://github.com/ygs22vbqbp-sudo/astrablox-plugins",
+  "license": "LicenseRef-AstraBlox",
+  "privacyPolicyUrl": "https://astrablox.one/privacy",
+  "keywords": [
+    "roblox",
+    "astrablox",
+    "datastore",
+    "monetization",
+    "anti-exploit",
+    "luau"
+  ],
+  "skills": "./skills/"
+}

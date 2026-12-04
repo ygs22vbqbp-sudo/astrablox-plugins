@@ -1,0 +1,3 @@
+{"name": "Kingdom", "style": "fantasy", "size": 512, "seed": 7, "rivers": 2, "vegetation": 450,
+ "places": ["village", "castle", "camp", "ruins", "dungeon", "harbor"],
+ "about": "A fantasy kingdom: rolling hills and a mountain range, two rivers to the sea, a castle on high ground, a riverside village, a forest camp, ruins, a dungeon entrance and a harbor, all linked by roads."}

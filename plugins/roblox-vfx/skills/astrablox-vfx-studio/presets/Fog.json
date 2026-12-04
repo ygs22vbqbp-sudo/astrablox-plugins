@@ -1,0 +1,77 @@
+{
+ "name": "Fog",
+ "duration": 4.0,
+ "loop": true,
+ "about": "Weather: low rolling ground fog over an 80-stud area. Pair it with Atmosphere.Density for distance haze.",
+ "layers": [
+  {
+   "type": "particles",
+   "name": "Fog",
+   "texture": "smoke_soft",
+   "area": [
+    80,
+    4,
+    80
+   ],
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "shape": "Box",
+   "spread": [
+    180,
+    180
+   ],
+   "always": true,
+   "rate": 4,
+   "lifetime": [
+    10,
+    12
+   ],
+   "speed": [
+    0.3,
+    0.8
+   ],
+   "size": [
+    [
+     0,
+     22
+    ],
+    [
+     1,
+     32
+    ]
+   ],
+   "rotation": [
+    0,
+    360
+   ],
+   "rot_speed": [
+    -4,
+    4
+   ],
+   "transparency": [
+    [
+     0,
+     1
+    ],
+    [
+     0.25,
+     0.82
+    ],
+    [
+     0.75,
+     0.82
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#c4ccd6",
+   "light_emission": 0,
+   "light_influence": 1
+  }
+ ]
+}

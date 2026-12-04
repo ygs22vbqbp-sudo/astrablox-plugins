@@ -1,0 +1,165 @@
+{
+ "name": "Idle",
+ "rig": "R15",
+ "priority": "Idle",
+ "loop": true,
+ "length": 3.0,
+ "plant_feet": true,
+ "feet": {
+  "Left": [
+   -0.1,
+   0
+  ],
+  "Right": [
+   0.1,
+   0
+  ]
+ },
+ "about": "Relaxed standing idle: slow breathing, a slight weight shift and loose arms. Loops.",
+ "keys": [
+  {
+   "t": 0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.02,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     0,
+     0
+    ],
+    "Head": [
+     0,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     4,
+     0,
+     6
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     10,
+     0,
+     0
+    ]
+   },
+   "label": "exhale"
+  },
+  {
+   "t": 1.5,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      2,
+      1.5
+     ],
+     "pos": [
+      0.04,
+      -0.05,
+      0
+     ]
+    },
+    "UpperTorso": [
+     3,
+     -2,
+     -1
+    ],
+    "Head": [
+     -3,
+     3,
+     0
+    ],
+    "RightUpperArm": [
+     2,
+     0,
+     8
+    ],
+    "LeftUpperArm": [
+     2,
+     0,
+     -8
+    ],
+    "RightLowerArm": [
+     14,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     14,
+     0,
+     0
+    ]
+   },
+   "label": "inhale"
+  },
+  {
+   "t": 3.0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.02,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     0,
+     0
+    ],
+    "Head": [
+     0,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     4,
+     0,
+     6
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     10,
+     0,
+     0
+    ]
+   },
+   "label": "exhale"
+  }
+ ]
+}

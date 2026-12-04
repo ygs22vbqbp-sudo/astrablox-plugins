@@ -1,0 +1,22 @@
+{
+  "name": "roblox-audio",
+  "version": "1.0.0",
+  "description": "Roblox sound: music, sound effects and 3D sound placement that makes a game feel alive.",
+  "author": {
+    "name": "AstraBlox",
+    "url": "https://astrablox.one"
+  },
+  "homepage": "https://astrablox.one",
+  "repository": "https://github.com/ygs22vbqbp-sudo/astrablox-plugins",
+  "license": "LicenseRef-AstraBlox",
+  "privacyPolicyUrl": "https://astrablox.one/privacy",
+  "keywords": [
+    "roblox",
+    "astrablox",
+    "audio",
+    "sound",
+    "music",
+    "sfx"
+  ],
+  "skills": "./skills/"
+}

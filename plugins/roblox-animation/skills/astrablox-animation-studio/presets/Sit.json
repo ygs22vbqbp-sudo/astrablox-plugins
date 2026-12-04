@@ -1,0 +1,211 @@
+{
+ "name": "Sit",
+ "rig": "R15",
+ "priority": "Core",
+ "loop": true,
+ "length": 2.0,
+ "about": "Seated on a chair or bench, hands resting on the knees, with slow breathing. Use for custom seats (Roblox seats already play a sit animation).",
+ "keys": [
+  {
+   "t": 0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -1.0,
+      0.35
+     ]
+    },
+    "UpperTorso": [
+     2,
+     0,
+     0
+    ],
+    "Head": [
+     -2,
+     0,
+     0
+    ],
+    "RightUpperLeg": [
+     90,
+     0,
+     6
+    ],
+    "LeftUpperLeg": [
+     90,
+     0,
+     -6
+    ],
+    "RightLowerLeg": [
+     -88,
+     0,
+     0
+    ],
+    "LeftLowerLeg": [
+     -88,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     45,
+     0,
+     8
+    ],
+    "LeftUpperArm": [
+     45,
+     0,
+     -8
+    ],
+    "RightLowerArm": [
+     30,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     30,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": 1.0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -1.02,
+      0.35
+     ]
+    },
+    "UpperTorso": [
+     4,
+     0,
+     0
+    ],
+    "Head": [
+     -2,
+     0,
+     0
+    ],
+    "RightUpperLeg": [
+     90,
+     0,
+     6
+    ],
+    "LeftUpperLeg": [
+     90,
+     0,
+     -6
+    ],
+    "RightLowerLeg": [
+     -88,
+     0,
+     0
+    ],
+    "LeftLowerLeg": [
+     -88,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     45,
+     0,
+     8
+    ],
+    "LeftUpperArm": [
+     45,
+     0,
+     -8
+    ],
+    "RightLowerArm": [
+     30,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     30,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t": 2.0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -1.0,
+      0.35
+     ]
+    },
+    "UpperTorso": [
+     2,
+     0,
+     0
+    ],
+    "Head": [
+     -2,
+     0,
+     0
+    ],
+    "RightUpperLeg": [
+     90,
+     0,
+     6
+    ],
+    "LeftUpperLeg": [
+     90,
+     0,
+     -6
+    ],
+    "RightLowerLeg": [
+     -88,
+     0,
+     0
+    ],
+    "LeftLowerLeg": [
+     -88,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     45,
+     0,
+     8
+    ],
+    "LeftUpperArm": [
+     45,
+     0,
+     -8
+    ],
+    "RightLowerArm": [
+     30,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     30,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "roblox-3d",
+  "version": "1.0.0",
+  "description": "Custom 3D models for Roblox made in Blender: clean meshes, PBR textures and the right stud scale.",
+  "author": {
+    "name": "AstraBlox",
+    "url": "https://astrablox.one"
+  },
+  "homepage": "https://astrablox.one",
+  "repository": "https://github.com/ygs22vbqbp-sudo/astrablox-plugins",
+  "license": "LicenseRef-AstraBlox",
+  "privacyPolicyUrl": "https://astrablox.one/privacy",
+  "keywords": [
+    "roblox",
+    "astrablox",
+    "blender",
+    "3d",
+    "mesh",
+    "pbr"
+  ],
+  "skills": "./skills/"
+}

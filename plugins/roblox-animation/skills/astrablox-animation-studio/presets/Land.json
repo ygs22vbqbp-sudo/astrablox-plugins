@@ -1,0 +1,156 @@
+{
+ "name": "Land",
+ "rig": "R15",
+ "priority": "Movement",
+ "loop": false,
+ "length": 0.45,
+ "plant_feet": true,
+ "feet": {
+  "Left": [
+   -0.15,
+   -0.1
+  ],
+  "Right": [
+   0.15,
+   0.1
+  ]
+ },
+ "about": "Landing: the body absorbs the impact in a deep crouch, then rises back to standing.",
+ "keys": [
+  {
+   "t": 0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.05,
+      0
+     ]
+    },
+    "RightUpperArm": [
+     40,
+     0,
+     30
+    ],
+    "LeftUpperArm": [
+     40,
+     0,
+     -30
+    ],
+    "RightLowerArm": [
+     20,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     20,
+     0,
+     0
+    ]
+   },
+   "label": "touch down",
+   "dir": "Out"
+  },
+  {
+   "t": 0.1,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      -16,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.65,
+      0.12
+     ]
+    },
+    "UpperTorso": [
+     -16,
+     0,
+     0
+    ],
+    "Head": [
+     16,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     30,
+     0,
+     25
+    ],
+    "LeftUpperArm": [
+     30,
+     0,
+     -25
+    ],
+    "RightLowerArm": [
+     30,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     30,
+     0,
+     0
+    ]
+   },
+   "label": "absorb"
+  },
+  {
+   "t": 0.45,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      0,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      0,
+      0
+     ]
+    },
+    "UpperTorso": [
+     0,
+     0,
+     0
+    ],
+    "Head": [
+     0,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     4,
+     0,
+     6
+    ],
+    "LeftUpperArm": [
+     4,
+     0,
+     -6
+    ],
+    "RightLowerArm": [
+     10,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     10,
+     0,
+     0
+    ]
+   },
+   "label": "stand"
+  }
+ ]
+}

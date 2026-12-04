@@ -1,0 +1,165 @@
+{
+ "name": "Block",
+ "rig": "R15",
+ "priority": "Action",
+ "loop": true,
+ "length": 1.2,
+ "plant_feet": true,
+ "feet": {
+  "Left": [
+   -0.15,
+   -0.45
+  ],
+  "Right": [
+   0.15,
+   0.35
+  ]
+ },
+ "about": "Blocking guard held up in front of the face, crouched and braced, with a small breathing bob. Loops while the block button is held.",
+ "keys": [
+  {
+   "t": 0,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      -6,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.4,
+      0
+     ]
+    },
+    "UpperTorso": [
+     -8,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     100,
+     40,
+     0
+    ],
+    "LeftUpperArm": [
+     100,
+     -40,
+     0
+    ],
+    "RightLowerArm": [
+     100,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     100,
+     0,
+     0
+    ],
+    "Head": [
+     10,
+     0,
+     0
+    ]
+   },
+   "label": "guard"
+  },
+  {
+   "t": 0.6,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      -7,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.45,
+      0
+     ]
+    },
+    "UpperTorso": [
+     -9,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     100,
+     40,
+     0
+    ],
+    "LeftUpperArm": [
+     100,
+     -40,
+     0
+    ],
+    "RightLowerArm": [
+     100,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     100,
+     0,
+     0
+    ],
+    "Head": [
+     10,
+     0,
+     0
+    ]
+   },
+   "label": "guard"
+  },
+  {
+   "t": 1.2,
+   "pose": {
+    "LowerTorso": {
+     "rot": [
+      -6,
+      0,
+      0
+     ],
+     "pos": [
+      0,
+      -0.4,
+      0
+     ]
+    },
+    "UpperTorso": [
+     -8,
+     0,
+     0
+    ],
+    "RightUpperArm": [
+     100,
+     40,
+     0
+    ],
+    "LeftUpperArm": [
+     100,
+     -40,
+     0
+    ],
+    "RightLowerArm": [
+     100,
+     0,
+     0
+    ],
+    "LeftLowerArm": [
+     100,
+     0,
+     0
+    ],
+    "Head": [
+     10,
+     0,
+     0
+    ]
+   },
+   "label": "guard"
+  }
+ ]
+}

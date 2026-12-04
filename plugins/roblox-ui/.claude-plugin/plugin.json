@@ -1,0 +1,23 @@
+{
+  "name": "roblox-ui",
+  "version": "1.0.0",
+  "description": "Roblox game UI: HUDs, shops, inventories, menus, settings and loading screens that work on PC, phone and console.",
+  "author": {
+    "name": "AstraBlox",
+    "url": "https://astrablox.one"
+  },
+  "homepage": "https://astrablox.one",
+  "repository": "https://github.com/ygs22vbqbp-sudo/astrablox-plugins",
+  "license": "LicenseRef-AstraBlox",
+  "privacyPolicyUrl": "https://astrablox.one/privacy",
+  "keywords": [
+    "roblox",
+    "astrablox",
+    "ui",
+    "gui",
+    "hud",
+    "shop",
+    "inventory"
+  ],
+  "skills": "./skills/"
+}

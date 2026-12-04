@@ -1,0 +1,3 @@
+{"name": "Skyhaven", "style": "island", "size": 768, "seed": 15, "rivers": 2, "vegetation": 600,
+ "places": ["harbor", "village", "castle", "tower", "ruins", "camp"],
+ "about": "A single green island in the sea for an adventure game: harbor, village, hilltop castle, lighthouse tower, ruins and a camp."}

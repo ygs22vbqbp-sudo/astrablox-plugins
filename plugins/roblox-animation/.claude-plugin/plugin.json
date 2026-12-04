@@ -1,0 +1,22 @@
+{
+  "name": "roblox-animation",
+  "version": "1.0.0",
+  "description": "Roblox character animation: R15/R6 KeyframeSequences for attacks, emotes, walk and run cycles, plus rigging.",
+  "author": {
+    "name": "AstraBlox",
+    "url": "https://astrablox.one"
+  },
+  "homepage": "https://astrablox.one",
+  "repository": "https://github.com/ygs22vbqbp-sudo/astrablox-plugins",
+  "license": "LicenseRef-AstraBlox",
+  "privacyPolicyUrl": "https://astrablox.one/privacy",
+  "keywords": [
+    "roblox",
+    "astrablox",
+    "animation",
+    "r15",
+    "r6",
+    "rig"
+  ],
+  "skills": "./skills/"
+}

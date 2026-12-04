@@ -1,0 +1,22 @@
+{
+  "name": "roblox-quality",
+  "version": "1.0.0",
+  "description": "Roblox testing and performance: automated playtests, finding errors, lag, memory and mobile performance.",
+  "author": {
+    "name": "AstraBlox",
+    "url": "https://astrablox.one"
+  },
+  "homepage": "https://astrablox.one",
+  "repository": "https://github.com/ygs22vbqbp-sudo/astrablox-plugins",
+  "license": "LicenseRef-AstraBlox",
+  "privacyPolicyUrl": "https://astrablox.one/privacy",
+  "keywords": [
+    "roblox",
+    "astrablox",
+    "playtest",
+    "qa",
+    "performance",
+    "mobile"
+  ],
+  "skills": "./skills/"
+}

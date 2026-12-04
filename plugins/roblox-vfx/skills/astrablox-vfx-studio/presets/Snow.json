@@ -1,0 +1,83 @@
+{
+ "name": "Snow",
+ "duration": 2.0,
+ "loop": true,
+ "about": "Weather: gentle snowfall over a 50-stud area. Play it on a part that follows the camera.",
+ "layers": [
+  {
+   "type": "particles",
+   "name": "Snow",
+   "texture": "snowflake",
+   "area": [
+    50,
+    1,
+    50
+   ],
+   "offset": [
+    0,
+    34,
+    0
+   ],
+   "shape": "Box",
+   "direction": "Bottom",
+   "spread": [
+    25,
+    25
+   ],
+   "always": true,
+   "rate": 45,
+   "lifetime": [
+    7,
+    8
+   ],
+   "speed": [
+    4,
+    6
+   ],
+   "acceleration": [
+    0.6,
+    0,
+    0.3
+   ],
+   "size": [
+    [
+     0,
+     0.6
+    ],
+    [
+     1,
+     0.6
+    ]
+   ],
+   "rotation": [
+    0,
+    360
+   ],
+   "rot_speed": [
+    -60,
+    60
+   ],
+   "transparency": [
+    [
+     0,
+     1
+    ],
+    [
+     0.1,
+     0.1
+    ],
+    [
+     0.9,
+     0.1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "color": "#ffffff",
+   "light_emission": 0.2,
+   "light_influence": 1
+  }
+ ]
+}
