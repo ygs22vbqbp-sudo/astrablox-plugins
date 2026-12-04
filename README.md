@@ -15,6 +15,9 @@ claude plugin marketplace add ygs22vbqbp-sudo/astrablox-plugins
 claude plugin install roblox-builder@astrablox
 ```
 
+This repository is private. The commands work for GitHub accounts that have access to it, when git on that
+computer is signed in to GitHub (for example with `gh auth login`). Ask AstraBlox for access.
+
 Then add the areas you want. Each one is its own plugin:
 
 | Plugin | What it adds |
