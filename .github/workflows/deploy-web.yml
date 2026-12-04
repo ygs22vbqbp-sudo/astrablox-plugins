@@ -1,0 +1,37 @@
+# Deploys AstraBlox Studio Web, the site skin and the plugin guides from AstraBlox's private repository.
+# It runs here because public repositories get free GitHub Actions minutes. It only runs when the owner starts it
+# (never for pull requests), reads the private code with a read-only token, and prints no source code.
+name: Deploy Studio Web
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch of the private repository to deploy
+        default: feature/web-engine
+        required: true
+permissions: {}
+concurrency:
+  group: deploy-web
+  cancel-in-progress: true
+jobs:
+  deploy:
+    if: github.repository_owner == 'ygs22vbqbp-sudo'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ygs22vbqbp-sudo/astrablox-macs
+          ref: ${{ inputs.ref }}
+          token: ${{ secrets.ASTRABLOX_REPO_TOKEN }}
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Build, test and upload
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        shell: bash
+        run: bash web_engine/tools/ci/web_engine_deploy.sh
