@@ -108,3 +108,7 @@ avatar, but very different body proportions (some Rthro bodies) can change foot 
 These scripts can't run inside an AstraBlox project (Studio Web), because `apply_changes` builds instances and scripts but runs no Python. Build the KeyframeSequence directly with the same Pose tree and the
 rotations from the matching preset (R15 rotations go straight into Pose.CFrame as CFrame.Angles in radians), keep
 every Pose under its parent part's Pose, and point the person to Roblox Studio for previews and checks.
+
+---
+
+© 2026 AstraBlox. Part of the [AstraBlox plugins](https://github.com/ygs22vbqbp-sudo/astrablox-plugins); free to use for building your own games under the LICENSE, not to republish. AstraBlox™ is a trademark of AstraBlox.

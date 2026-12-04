@@ -1,3 +1,4 @@
+# Copyright (c) 2026 AstraBlox. All rights reserved. Part of the AstraBlox plugins; use is covered by the LICENSE file.
 """Preview an AstraBlox VFX spec without Roblox: an approximate particle simulation drawn with the real textures.
 
     python vfx_preview.py presets/Explosion.json --out previews/            # strip of 6 frames (PNG) + clip (GIF)

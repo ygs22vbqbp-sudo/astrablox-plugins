@@ -1,3 +1,4 @@
+# Copyright (c) 2026 AstraBlox. All rights reserved. Part of the AstraBlox plugins; use is covered by the LICENSE file.
 """Build a Roblox VFX package from an effect spec (JSON): a real effect model plus the code to play it.
 
     python vfx_build.py presets/fireball.json --out out/ [--textures textures.json]

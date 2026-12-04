@@ -1,3 +1,4 @@
+# Copyright (c) 2026 AstraBlox. All rights reserved. Part of the AstraBlox plugins; use is covered by the LICENSE file.
 """Map and 3D view of a generated world (PIL + numpy). Approximate: Studio's terrain shading and water look different."""
 import math, os
 import numpy as np

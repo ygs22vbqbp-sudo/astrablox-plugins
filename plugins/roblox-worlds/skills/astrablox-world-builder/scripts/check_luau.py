@@ -1,3 +1,4 @@
+# Copyright (c) 2026 AstraBlox. All rights reserved. Part of the AstraBlox plugins; use is covered by the LICENSE file.
 """Check Luau with Roblox's API types (luau-lsp). Also pulls every Script/LocalScript/ModuleScript out of .rbxmx files.
 
     python check_luau.py file.luau model.rbxmx ...   [--tools DIR]

@@ -38,3 +38,7 @@ Use this skill whenever the user asks about: **blender, 3d model, mesh, pbr, sur
 - Zero deprecated Roblox APIs (`wait`, `spawn`, `delay`, `BodyVelocity`, `Humanoid:LoadAnimation`, legacy `Chat`).
 - Clean `--!strict` Luau with server authority on all gameplay, economy, and combat state.
 - Verified exact model match, realistic Roblox stud scale, grounded pivots (zero floating/buried meshes), clean Explorer organization, and 60 FPS readiness.
+
+---
+
+© 2026 AstraBlox. Part of the [AstraBlox plugins](https://github.com/ygs22vbqbp-sudo/astrablox-plugins); free to use for building your own games under the LICENSE, not to republish. AstraBlox™ is a trademark of AstraBlox.

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 AstraBlox. All rights reserved. Part of the AstraBlox plugins; use is covered by the LICENSE file.
 """Pack the AstraUI kit into files that install it in a Roblox place.
 
     python ui_pack.py --out build                                   # everything: HUD, shop, inventory, settings, menu, loading

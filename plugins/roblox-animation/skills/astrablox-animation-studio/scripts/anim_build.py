@@ -1,3 +1,4 @@
+# Copyright (c) 2026 AstraBlox. All rights reserved. Part of the AstraBlox plugins; use is covered by the LICENSE file.
 """Build a Roblox animation from a spec: a KeyframeSequence (.rbxmx) plus the code to add, test and use it.
 
     python anim_build.py presets/SwordSlash1.json --out out/ [--rig R6] [--mirror]

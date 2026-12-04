@@ -121,3 +121,7 @@ the server Scripts and PlayerData into `ServerScriptService.AstraUI`, the LocalS
 
 - `references/screen-recipes.md`: anatomy and must-haves for shops, HUDs, inventories, settings, menus, loading,
   dialogue, quests, trading, notifications and admin panels.
+
+---
+
+© 2026 AstraBlox. Part of the [AstraBlox plugins](https://github.com/ygs22vbqbp-sudo/astrablox-plugins); free to use for building your own games under the LICENSE, not to republish. AstraBlox™ is a trademark of AstraBlox.

@@ -44,3 +44,7 @@ No MCP? Write the JSON and let the user paste it into the editor (Ctrl+V) — se
 | [examples/](examples/) | 15 complete, tested UIs in rbxui format with design notes and renders (6 inspired by hit games) |
 | [checklist.md](checklist.md) | Final verification list |
 | [tool/](tool/README.md) | RbxUI Studio itself (editor, MCP server, Studio plugin) |
+
+---
+
+© 2026 AstraBlox. Part of the [AstraBlox plugins](https://github.com/ygs22vbqbp-sudo/astrablox-plugins); free to use for building your own games under the LICENSE, not to republish. AstraBlox™ is a trademark of AstraBlox.

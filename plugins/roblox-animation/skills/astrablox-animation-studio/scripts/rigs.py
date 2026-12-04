@@ -1,3 +1,4 @@
+# Copyright (c) 2026 AstraBlox. All rights reserved. Part of the AstraBlox plugins; use is covered by the LICENSE file.
 """Roblox character rigs for authoring and checking animations without Studio.
 
 A KeyframeSequence stores, for every joint, a CFrame that Roblox puts in Motor6D.Transform:

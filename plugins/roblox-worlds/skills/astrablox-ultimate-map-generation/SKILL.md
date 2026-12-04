@@ -30,3 +30,7 @@ When a user asks for a large multi-district or multi-system world (e.g., open-wo
 - Zero deprecated Roblox APIs (`wait`, `spawn`, `delay`, `BodyVelocity`, `Humanoid:LoadAnimation`, legacy `Chat`).
 - Clean `--!strict` Luau with server authority on all gameplay, vehicle, and NPC state.
 - Zero blocky placeholder buildings, zero mismatched models, zero floating parts, verified SpawnLocation clearance, and 60 FPS StreamingEnabled readiness.
+
+---
+
+© 2026 AstraBlox. Part of the [AstraBlox plugins](https://github.com/ygs22vbqbp-sudo/astrablox-plugins); free to use for building your own games under the LICENSE, not to republish. AstraBlox™ is a trademark of AstraBlox.

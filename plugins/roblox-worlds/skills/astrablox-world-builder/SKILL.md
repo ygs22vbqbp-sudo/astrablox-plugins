@@ -84,3 +84,7 @@ The map and 3D view are approximate: Studio's terrain materials, grass and water
 These scripts can't run inside an AstraBlox project (Studio Web), because `apply_changes` builds instances and scripts but runs no Python. Use the design rules in `references/world-design.md` to lay out
 terrain and places directly, keep places on level ground and connected, and point the person to Roblox Studio (or run the
 scripts locally) for the full generator and checks.
+
+---
+
+© 2026 AstraBlox. Part of the [AstraBlox plugins](https://github.com/ygs22vbqbp-sudo/astrablox-plugins); free to use for building your own games under the LICENSE, not to republish. AstraBlox™ is a trademark of AstraBlox.

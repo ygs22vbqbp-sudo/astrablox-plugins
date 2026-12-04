@@ -1,3 +1,4 @@
+# Copyright (c) 2026 AstraBlox. All rights reserved. Part of the AstraBlox plugins; use is covered by the LICENSE file.
 """Animation spec -> keyframes, sampling (the same interpolation Roblox uses) and quality checks."""
 import json, math
 import numpy as np

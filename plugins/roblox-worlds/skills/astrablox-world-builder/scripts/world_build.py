@@ -1,3 +1,4 @@
+# Copyright (c) 2026 AstraBlox. All rights reserved. Part of the AstraBlox plugins; use is covered by the LICENSE file.
 """Generate an open world from a spec and write everything needed to build it in Roblox Studio.
 
     python world_build.py presets/Kingdom.json --out out/ [--seed 12] [--size 768] [--style alpine]

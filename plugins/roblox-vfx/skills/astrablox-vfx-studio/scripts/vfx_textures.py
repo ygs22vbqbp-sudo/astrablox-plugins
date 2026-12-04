@@ -1,3 +1,4 @@
+# Copyright (c) 2026 AstraBlox. All rights reserved. Part of the AstraBlox plugins; use is covered by the LICENSE file.
 """Generate production VFX textures for Roblox ParticleEmitters, Beams and Trails (PNG with alpha). Only numpy needed.
 
 Textures are white/greyscale so the emitter's Color sequence tints them (one texture serves fire, magic, ice...).

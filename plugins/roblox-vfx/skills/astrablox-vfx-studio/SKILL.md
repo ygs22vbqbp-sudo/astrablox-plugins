@@ -113,3 +113,7 @@ details differ, so the final word is a Studio play test.
 ## In an AstraBlox project
 
 These scripts can't run inside an AstraBlox project (Studio Web), because `apply_changes` builds instances and scripts but runs no Python. Build the effect directly: create the same layers as ParticleEmitters, Beams, PointLights and Attachments with the values from the matching preset and the rules in `references/vfx-craft.md`, put area emitters in invisible anchored parts, and say which textures are Roblox built-ins until the user uploads the generated ones. For the full pipeline (textures, preview, .rbxmx, type check), run the scripts locally and install the result in Roblox Studio.
+
+---
+
+© 2026 AstraBlox. Part of the [AstraBlox plugins](https://github.com/ygs22vbqbp-sudo/astrablox-plugins); free to use for building your own games under the LICENSE, not to republish. AstraBlox™ is a trademark of AstraBlox.

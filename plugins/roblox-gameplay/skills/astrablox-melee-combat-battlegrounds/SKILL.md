@@ -26,3 +26,7 @@ Use this skill whenever the user asks about: **combat, melee, sword, combo, batt
 - Zero deprecated Roblox APIs (`wait`, `spawn`, `delay`, `BodyVelocity`, `Humanoid:LoadAnimation`, legacy `Chat`).
 - Clean `--!strict` Luau with server authority on all gameplay, economy, and combat state.
 - Proper Roblox stud scale, grounded pivots, clean Explorer organization, and 60 FPS mobile readiness.
+
+---
+
+© 2026 AstraBlox. Part of the [AstraBlox plugins](https://github.com/ygs22vbqbp-sudo/astrablox-plugins); free to use for building your own games under the LICENSE, not to republish. AstraBlox™ is a trademark of AstraBlox.

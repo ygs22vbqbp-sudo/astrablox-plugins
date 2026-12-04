@@ -1,3 +1,4 @@
+# Copyright (c) 2026 AstraBlox. All rights reserved. Part of the AstraBlox plugins; use is covered by the LICENSE file.
 """Write Roblox model files (.rbxmx, Roblox XML) from Python.
 
 Studio opens them with right-click > Insert from File (or drag the file into the viewport). Property names and enum

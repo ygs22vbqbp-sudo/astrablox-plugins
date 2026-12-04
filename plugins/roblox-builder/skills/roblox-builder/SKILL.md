@@ -145,3 +145,7 @@ The other AstraBlox plugins add one area each. Load the skill when the work reac
 - `references/free-model-safety.md`: checking Creator Store models for hidden scripts
 - `references/playtest-checklist.md`: what to check before saying a game works
 - `references/example-pet-simulator.md`: a whole game, start to finish, as a worked example
+
+---
+
+© 2026 AstraBlox. Part of the [AstraBlox plugins](https://github.com/ygs22vbqbp-sudo/astrablox-plugins); free to use for building your own games under the LICENSE, not to republish. AstraBlox™ is a trademark of AstraBlox.

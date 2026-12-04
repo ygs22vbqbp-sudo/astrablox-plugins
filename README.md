@@ -15,9 +15,6 @@ claude plugin marketplace add ygs22vbqbp-sudo/astrablox-plugins
 claude plugin install roblox-builder@astrablox
 ```
 
-This repository is private. The commands work for GitHub accounts that have access to it, when git on that
-computer is signed in to GitHub (for example with `gh auth login`). Ask AstraBlox for access.
-
 Then add the areas you want. Each one is its own plugin:
 
 | Plugin | What it adds |
@@ -82,6 +79,15 @@ claude plugin uninstall roblox-builder@astrablox
 
 Claude Code doesn't auto-update third-party marketplaces by default. To turn it on, open `/plugin`, go to
 **Marketplaces**, pick `astrablox` and choose **Enable auto-update**.
+
+## License
+
+Free to use: install these plugins and use them, their skills and their scripts to build your own Roblox games,
+including games you publish or sell. The games you make are yours.
+
+Not allowed: copying the plugins, skills, references or scripts into another plugin, skill pack, template, course or
+product, or republishing them as your own, without written permission from AstraBlox. Forks are only for sending
+fixes back here. Copies that break these terms are taken down. The full terms are in [LICENSE](LICENSE).
 
 ## Privacy
 

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 AstraBlox. All rights reserved. Part of the AstraBlox plugins; use is covered by the LICENSE file.
 """Preview a Roblox animation spec: a blocky R15/R6 character posed by the same joint maths Roblox uses.
 
     python anim_preview.py presets/SwordSlash1.json --out previews/        # key poses (PNG) + clip (GIF)

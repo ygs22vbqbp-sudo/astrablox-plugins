@@ -1,4 +1,5 @@
 --!nonstrict
+-- Copyright (c) 2026 AstraBlox. All rights reserved. Part of the AstraBlox plugins; use is covered by the LICENSE file.
 --[[
 	AstraUI Loading screen (LocalScript, ReplicatedFirst.AstraUILoading)
 

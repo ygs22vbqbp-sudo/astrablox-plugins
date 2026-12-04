@@ -1,4 +1,5 @@
 --!strict
+-- Copyright (c) 2026 AstraBlox. All rights reserved. Part of the AstraBlox plugins; use is covered by the LICENSE file.
 -- VFXPlayer: plays an AstraBlox VFX model (made by vfx_build.py) from its Timeline module.
 --
 --   local VFXPlayer = require(path.to.VFXPlayer)
