@@ -1,0 +1,73 @@
+# Makes optimized GLB copies of chosen Roblox Creator Store models (and the owner's Roblox avatar/outfits) for the
+# AstraBlox website, from Roblox's public 3D thumbnail service, so visitors load static files instead of asking Roblox.
+# preview: builds the GLBs and keeps them as a 1-day artifact. push: also uploads them to R2 web-engine/lib/rbx/
+# (new names only, never overwrites). Runs only when the owner (or his agent) starts it.
+name: Toolbox assets
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: preview or push
+        required: true
+        default: preview
+      items:
+        description: Space-separated slug=assetId (or slug=user:ID / slug=outfit:ID)
+        required: true
+permissions: {}
+concurrency:
+  group: toolbox-assets
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.repository_owner == 'ygs22vbqbp-sudo'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Tools
+        run: npm i --no-save --no-audit --no-fund obj2gltf@3 @gltf-transform/cli@4 >/dev/null
+      - name: Make GLBs
+        env:
+          ITEMS: ${{ inputs.items }}
+        run: node .github/scripts/toolbox_assets.mjs
+      - name: Optimize (webp textures up to 1024 px, meshopt)
+        shell: bash
+        run: |
+          set -euo pipefail
+          for f in work/*.raw.glb; do
+            [ -e "$f" ] || continue
+            s=$(basename "$f" .raw.glb)
+            npx gltf-transform optimize "$f" "out/$s.glb" --texture-compress webp --texture-size 1024 --compress meshopt --simplify false >/dev/null
+            echo "$s $(stat -c%s "$f") -> $(stat -c%s "out/$s.glb") bytes $(sha256sum "out/$s.glb" | cut -c1-16)"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: toolbox-assets
+          path: out/
+          retention-days: 1
+      - name: Upload to R2 (new names only)
+        if: inputs.mode == 'push'
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/r2/buckets/astrablox-updates/objects/web-engine/lib/rbx"
+          for f in out/*.glb; do
+            n=$(basename "$f"); [[ "$n" =~ ^[a-z0-9-]{2,40}\.glb$ ]] || { echo "bad name $n"; exit 1; }
+            code=$(curl -sS -o /dev/null -w "%{http_code}" -H "Authorization: Bearer $CF_TOKEN" "$base/$n")
+            if [ "$code" != 404 ]; then echo "$n already online, kept as is"; continue; fi
+            curl -fsS -X PUT -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: model/gltf-binary" --data-binary "@$f" "$base/$n" >/dev/null
+            curl -fsS -H "Authorization: Bearer $CF_TOKEN" "$base/$n" -o check
+            [ "$(sha256sum check | cut -c1-64)" = "$(sha256sum "$f" | cut -c1-64)" ] || { echo "upload check failed for $n"; exit 1; }
+            echo "added web-engine/lib/rbx/$n"
+          done
