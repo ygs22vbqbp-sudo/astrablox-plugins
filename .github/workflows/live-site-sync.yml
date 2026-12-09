@@ -19,7 +19,7 @@ on:
         description: (push) branch of the private repository holding web_engine/live/<name>
         default: feature/web-engine
       expect:
-        description: (push) space-separated sha256 each live file must have now, same order as files
+        description: (push) space-separated sha256 each live file must have now (or new for a picture that isn't online yet), same order as files
         default: ""
 permissions: {}
 concurrency:
@@ -58,21 +58,32 @@ jobs:
           stamp=$(date -u +%Y%m%d-%H%M%S)
           for i in "${!names[@]}"; do
             n="${names[$i]}"
-            [[ "$n" =~ ^[a-z0-9._-]+\.(html|css|js)$ ]] || { echo "bad name $n"; exit 1; }
+            [[ "$n" =~ ^([a-z0-9._-]+\.(html|css|js)|img/agent-[a-z]+\.webp)$ ]] || { echo "bad name $n"; exit 1; }
+            mkdir -p "out/$(dirname "$n")"
+            # a new picture has no live copy yet: expect "new" for it
+            if [ "$MODE" = push ] && [ "${shas[$i]:-}" = new ]; then
+              curl -sS -o /dev/null -w "%{http_code}" -H "Authorization: Bearer $CF_TOKEN" "$base/$n" | grep -qx 404 || { echo "$n already exists; nothing uploaded"; exit 1; }
+              new="web_engine/live/$n"; [ -f "$new" ] || { echo "missing $new"; exit 1; }
+              curl -fsS -X PUT -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: image/webp" --data-binary "@$new" "$base/$n" >/dev/null
+              curl -fsS -H "Authorization: Bearer $CF_TOKEN" "$base/$n" -o check
+              [ "$(sha256sum check | cut -c1-64)" = "$(sha256sum "$new" | cut -c1-64)" ] || { echo "upload check failed for $n"; exit 1; }
+              echo "added $n $(sha256sum "$new" | cut -c1-64)"; continue
+            fi
             curl -fsS -H "Authorization: Bearer $CF_TOKEN" "$base/$n" -o "out/$n"
             cur=$(sha256sum "out/$n" | cut -c1-64)
             echo "live $n $(stat -c%s "out/$n") bytes sha $cur"
             if [ "$MODE" = push ]; then
               want="${shas[$i]:-}"; [ "$cur" = "$want" ] || { echo "live $n changed (expected $want); nothing uploaded"; exit 1; }
               new="web_engine/live/$n"; [ -f "$new" ] || { echo "missing $new"; exit 1; }
-              ct="text/html; charset=utf-8"; case "$n" in *.css) ct="text/css; charset=utf-8";; *.js) ct="application/javascript; charset=utf-8";; esac
-              curl -fsS -X PUT -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: $ct" --data-binary "@out/$n" "$base/backups/$stamp-$n" >/dev/null
-              curl -fsS -H "Authorization: Bearer $CF_TOKEN" "$base/backups/$stamp-$n" -o back
+              ct="text/html; charset=utf-8"; case "$n" in *.css) ct="text/css; charset=utf-8";; *.js) ct="application/javascript; charset=utf-8";; *.webp) ct="image/webp";; esac
+              bk="backups/$stamp-${n//\//-}"
+              curl -fsS -X PUT -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: $ct" --data-binary "@out/$n" "$base/$bk" >/dev/null
+              curl -fsS -H "Authorization: Bearer $CF_TOKEN" "$base/$bk" -o back
               [ "$(sha256sum back | cut -c1-64)" = "$cur" ] || { echo "backup check failed"; exit 1; }
               curl -fsS -X PUT -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: $ct" --data-binary "@$new" "$base/$n" >/dev/null
               curl -fsS -H "Authorization: Bearer $CF_TOKEN" "$base/$n" -o check
               [ "$(sha256sum check | cut -c1-64)" = "$(sha256sum "$new" | cut -c1-64)" ] || { echo "upload check failed for $n"; exit 1; }
-              echo "pushed $n -> $(sha256sum "$new" | cut -c1-64), backup web-engine/backups/$stamp-$n"
+              echo "pushed $n -> $(sha256sum "$new" | cut -c1-64), backup web-engine/$bk"
             fi
           done
       - uses: actions/upload-artifact@v4
