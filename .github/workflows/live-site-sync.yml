@@ -1,0 +1,83 @@
+# Copies the live AstraBlox site pages between Cloudflare R2 and the private repository, for editing.
+# pull: downloads the live pages (the same files anyone gets from astrablox.one) as a 1-day artifact.
+# push: uploads edited pages from a private branch, only if each live file still has the hash it was edited from,
+#       with a backup of every replaced file first. Runs only when the owner (or his agent) starts it; logs show
+#       file names, sizes and hashes only.
+name: Live site sync
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: pull or push
+        required: true
+        default: pull
+      files:
+        description: Space-separated names under web-engine/ (e.g. home.html engine.html)
+        required: true
+        default: home.html
+      ref:
+        description: (push) branch of the private repository holding web_engine/live/<name>
+        default: feature/web-engine
+      expect:
+        description: (push) space-separated sha256 each live file must have now, same order as files
+        default: ""
+permissions: {}
+concurrency:
+  group: deploy-web
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.repository_owner == 'ygs22vbqbp-sudo'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        if: inputs.mode == 'push'
+        with:
+          repository: ygs22vbqbp-sudo/astrablox-macs
+          ref: ${{ inputs.ref }}
+          token: ${{ secrets.ASTRABLOX_REPO_TOKEN }}
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout: web_engine/live
+      - name: Sync
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          MODE: ${{ inputs.mode }}
+          FILES: ${{ inputs.files }}
+          EXPECT: ${{ inputs.expect }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/r2/buckets/astrablox-updates/objects/web-engine"
+          mkdir -p out
+          read -ra names <<< "$FILES"; read -ra shas <<< "${EXPECT:-}"
+          stamp=$(date -u +%Y%m%d-%H%M%S)
+          for i in "${!names[@]}"; do
+            n="${names[$i]}"
+            [[ "$n" =~ ^[a-z0-9._-]+\.(html|css|js)$ ]] || { echo "bad name $n"; exit 1; }
+            curl -fsS -H "Authorization: Bearer $CF_TOKEN" "$base/$n" -o "out/$n"
+            cur=$(sha256sum "out/$n" | cut -c1-64)
+            echo "live $n $(stat -c%s "out/$n") bytes sha $cur"
+            if [ "$MODE" = push ]; then
+              want="${shas[$i]:-}"; [ "$cur" = "$want" ] || { echo "live $n changed (expected $want); nothing uploaded"; exit 1; }
+              new="web_engine/live/$n"; [ -f "$new" ] || { echo "missing $new"; exit 1; }
+              ct="text/html; charset=utf-8"; case "$n" in *.css) ct="text/css; charset=utf-8";; *.js) ct="application/javascript; charset=utf-8";; esac
+              curl -fsS -X PUT -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: $ct" --data-binary "@out/$n" "$base/backups/$stamp-$n" >/dev/null
+              curl -fsS -H "Authorization: Bearer $CF_TOKEN" "$base/backups/$stamp-$n" -o back
+              [ "$(sha256sum back | cut -c1-64)" = "$cur" ] || { echo "backup check failed"; exit 1; }
+              curl -fsS -X PUT -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: $ct" --data-binary "@$new" "$base/$n" >/dev/null
+              curl -fsS -H "Authorization: Bearer $CF_TOKEN" "$base/$n" -o check
+              [ "$(sha256sum check | cut -c1-64)" = "$(sha256sum "$new" | cut -c1-64)" ] || { echo "upload check failed for $n"; exit 1; }
+              echo "pushed $n -> $(sha256sum "$new" | cut -c1-64), backup web-engine/backups/$stamp-$n"
+            fi
+          done
+      - uses: actions/upload-artifact@v4
+        if: inputs.mode == 'pull'
+        with:
+          name: live-site
+          path: out/
+          retention-days: 1
