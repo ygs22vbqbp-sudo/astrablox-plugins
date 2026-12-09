@@ -58,13 +58,13 @@ jobs:
           stamp=$(date -u +%Y%m%d-%H%M%S)
           for i in "${!names[@]}"; do
             n="${names[$i]}"
-            [[ "$n" =~ ^([a-z0-9._-]+\.(html|css|js)|img/agent-[a-z]+\.webp|img/og-[a-z]+\.jpg)$ ]] || { echo "bad name $n"; exit 1; }
+            [[ "$n" =~ ^([a-z0-9._-]+\.(html|css|js)|img/agent-[a-z]+\.webp|img/og-[a-z]+\.jpg|lib/king/[a-z0-9-]+\.glb)$ ]] || { echo "bad name $n"; exit 1; }
             mkdir -p "out/$(dirname "$n")"
-            # a new picture has no live copy yet: expect "new" for it
+            # a new picture or model has no live copy yet: expect "new" for it
             if [ "$MODE" = push ] && [ "${shas[$i]:-}" = new ]; then
               curl -sS -o /dev/null -w "%{http_code}" -H "Authorization: Bearer $CF_TOKEN" "$base/$n" | grep -qx 404 || { echo "$n already exists; nothing uploaded"; exit 1; }
               new="web_engine/live/$n"; [ -f "$new" ] || { echo "missing $new"; exit 1; }
-              pt="image/webp"; case "$n" in *.jpg) pt="image/jpeg";; esac
+              pt="image/webp"; case "$n" in *.jpg) pt="image/jpeg";; *.glb) pt="model/gltf-binary";; esac
               curl -fsS -X PUT -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: $pt" --data-binary "@$new" "$base/$n" >/dev/null
               curl -fsS -H "Authorization: Bearer $CF_TOKEN" "$base/$n" -o check
               [ "$(sha256sum check | cut -c1-64)" = "$(sha256sum "$new" | cut -c1-64)" ] || { echo "upload check failed for $n"; exit 1; }
@@ -76,7 +76,7 @@ jobs:
             if [ "$MODE" = push ]; then
               want="${shas[$i]:-}"; [ "$cur" = "$want" ] || { echo "live $n changed (expected $want); nothing uploaded"; exit 1; }
               new="web_engine/live/$n"; [ -f "$new" ] || { echo "missing $new"; exit 1; }
-              ct="text/html; charset=utf-8"; case "$n" in *.css) ct="text/css; charset=utf-8";; *.js) ct="application/javascript; charset=utf-8";; *.webp) ct="image/webp";; *.jpg) ct="image/jpeg";; esac
+              ct="text/html; charset=utf-8"; case "$n" in *.css) ct="text/css; charset=utf-8";; *.js) ct="application/javascript; charset=utf-8";; *.webp) ct="image/webp";; *.jpg) ct="image/jpeg";; *.glb) ct="model/gltf-binary";; esac
               bk="backups/$stamp-${n//\//-}"
               curl -fsS -X PUT -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: $ct" --data-binary "@out/$n" "$base/$bk" >/dev/null
               curl -fsS -H "Authorization: Bearer $CF_TOKEN" "$base/$bk" -o back
