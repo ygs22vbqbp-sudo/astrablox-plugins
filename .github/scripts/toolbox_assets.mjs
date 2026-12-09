@@ -6,7 +6,7 @@ import path from "node:path";
 import obj2gltf from "obj2gltf";
 const items = String(process.env.ITEMS || "").trim().split(/\s+/).filter(Boolean).map((s) => { const m = /^([a-z0-9-]{2,40})=((?:user:|outfit:)?\d{1,20})$/.exec(s); if (!m) throw new Error("bad item " + s); return { slug: m[1], ref: m[2] }; });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const cdn = (h) => { let a = 31; for (let i = 0; i < h.length; i++) a ^= h.charCodeAt(i); return `https://t${a % 8}.rbxcdn.com/${h}`; };
+const cdn = (h) => `https://astrablox.one/api/v1/toolbox/cdn/${h}`;
 const okHash = (h) => /^(?:\d{1,4}DAY-)?[a-f0-9]{32}$/.test(String(h || ""));
 async function get(url, kind = "json") {
   for (let t = 0; t < 8; t++) {
@@ -22,10 +22,21 @@ await fs.mkdir("out", { recursive: true });
 for (const it of items) {
   const [kind, id] = it.ref.includes(":") ? it.ref.split(":") : ["asset", it.ref];
   const meta3d = kind === "user" ? `https://thumbnails.roblox.com/v1/users/avatar-3d?userId=${id}` : kind === "outfit" ? `https://thumbnails.roblox.com/v1/users/outfit-3d?outfitId=${id}` : `https://thumbnails.roblox.com/v1/assets-thumbnail-3d?assetId=${id}`;
-  let t = null;
-  for (let k = 0; k < 10; k++) { t = await get(meta3d); if (t && t.state === "Completed" && t.imageUrl) break; await sleep(4000); }
-  if (!t || t.state !== "Completed") { console.log(`skip ${it.slug}: 3D not available (${t && t.state})`); continue; }
-  const meta = await get(t.imageUrl);
+  // Creator Store models: through AstraBlox's own Toolbox route (it holds the Roblox key server-side; the key never
+  // leaves the server). Avatars/outfits: Roblox's public 3D thumbnail endpoint.
+  let meta = null;
+  if (kind === "asset") {
+    let m = null;
+    for (let k = 0; k < 10; k++) { try { m = await get(`https://astrablox.one/api/v1/toolbox/model3d?assetId=${id}`); } catch (e) { m = { status: "error", e: String(e.message) }; await sleep(15000); continue; } if (m && m.status === "ready") break; await sleep(5000); }
+    if (!m || m.status !== "ready") { console.log(`skip ${it.slug}: 3D not available (${m && (m.status + " " + (m.e || m.state || ""))})`); continue; }
+    const h = (u) => String(u || "").split("/").pop();
+    meta = { obj: h(m.obj), mtl: h(m.mtl), textures: (m.textures || []).map(h), aabb: m.aabb };
+  } else {
+    let t = null;
+    try { for (let k = 0; k < 10; k++) { t = await get(meta3d); if (t && t.state === "Completed" && t.imageUrl) break; await sleep(4000); } } catch (e) { console.log(`skip ${it.slug}: ${e.message}`); continue; }
+    if (!t || t.state !== "Completed") { console.log(`skip ${it.slug}: 3D not available (${t && t.state})`); continue; }
+    meta = await get(t.imageUrl);
+  }
   if (!okHash(meta.obj) || !okHash(meta.mtl)) { console.log(`skip ${it.slug}: no mesh`); continue; }
   const dir = path.join("work", it.slug); await fs.mkdir(dir, { recursive: true });
   let mtl = (await get(cdn(meta.mtl), "bin")).toString("utf8");
@@ -39,6 +50,6 @@ for (const it of items) {
   if (kind === "asset") { try { const d = await get(`https://economy.roblox.com/v2/assets/${id}/details`); name = String(d.Name || ""); creator = String((d.Creator && d.Creator.Name) || ""); } catch {} }
   credits.push({ slug: it.slug, kind, id, name, creator, aabb: meta.aabb || null });
   console.log(`made ${it.slug}: obj ${(obj.length / 1e6).toFixed(2)} MB, ${(meta.textures || []).length} textures`);
-  await sleep(1500);
+  await sleep(2500);
 }
 await fs.writeFile("out/credits.json", JSON.stringify(credits, null, 1));
