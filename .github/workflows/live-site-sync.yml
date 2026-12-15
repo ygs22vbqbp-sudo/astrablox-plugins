@@ -12,7 +12,7 @@ on:
         required: true
         default: pull
       files:
-        description: Space-separated names under web-engine/ (e.g. home.html engine.html)
+        description: Space-separated names under web-engine/ (e.g. home.html engine.html plugin/AstraBlox.lua)
         required: true
         default: home.html
       ref:
@@ -58,7 +58,7 @@ jobs:
           stamp=$(date -u +%Y%m%d-%H%M%S)
           for i in "${!names[@]}"; do
             n="${names[$i]}"
-            [[ "$n" =~ ^([a-z0-9._-]+\.(html|css|js)|img/agent-[a-z]+\.webp|img/og-[a-z]+\.jpg|lib/king/[a-z0-9-]+\.glb)$ ]] || { echo "bad name $n"; exit 1; }
+            [[ "$n" =~ ^([a-z0-9._-]+\.(html|css|js)|img/agent-[a-z]+\.webp|img/og-[a-z]+\.jpg|lib/king/[a-z0-9-]+\.glb|plugin/AstraBlox\.lua)$ ]] || { echo "bad name $n"; exit 1; }
             mkdir -p "out/$(dirname "$n")"
             # a new picture or model has no live copy yet: expect "new" for it
             if [ "$MODE" = push ] && [ "${shas[$i]:-}" = new ]; then
@@ -76,7 +76,8 @@ jobs:
             if [ "$MODE" = push ]; then
               want="${shas[$i]:-}"; [ "$cur" = "$want" ] || { echo "live $n changed (expected $want); nothing uploaded"; exit 1; }
               new="web_engine/live/$n"; [ -f "$new" ] || { echo "missing $new"; exit 1; }
-              ct="text/html; charset=utf-8"; case "$n" in *.css) ct="text/css; charset=utf-8";; *.js) ct="application/javascript; charset=utf-8";; *.webp) ct="image/webp";; *.jpg) ct="image/jpeg";; *.glb) ct="model/gltf-binary";; esac
+              if [ "$n" = plugin/AstraBlox.lua ]; then [ "$(grep -c '^local DEFAULT_CLOUD_KEY = "__ASTRABLOX_CLOUD_KEY__"$' "$new")" = 1 ] || { echo "plugin key placeholder missing; nothing uploaded"; exit 1; }; fi
+              ct="text/html; charset=utf-8"; case "$n" in *.lua) ct="text/plain; charset=utf-8";; *.css) ct="text/css; charset=utf-8";; *.js) ct="application/javascript; charset=utf-8";; *.webp) ct="image/webp";; *.jpg) ct="image/jpeg";; *.glb) ct="model/gltf-binary";; esac
               bk="backups/$stamp-${n//\//-}"
               curl -fsS -X PUT -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: $ct" --data-binary "@out/$n" "$base/$bk" >/dev/null
               curl -fsS -H "Authorization: Bearer $CF_TOKEN" "$base/$bk" -o back
